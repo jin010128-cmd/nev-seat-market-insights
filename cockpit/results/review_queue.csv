@@ -1,0 +1,58 @@
+﻿model_id,feature_id,status,next_action,source_id,url
+ET5,nav,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+ET5,net,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+ET5,ota,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+ET5,rear,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+ET5,remote,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+ET5,soc,U,Find trim-level configuration or dated local evidence,S05,https://www.nio.com/news/20250525001
+L6,hud,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,key,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,nav,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,net,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,ota,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,rear,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,remote,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+L6,screen,U,Find trim-level configuration or dated local evidence,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+M03,hud,U,Find trim-level configuration or dated local evidence,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,rear,U,Find trim-level configuration or dated local evidence,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M3,hud,U,Find trim-level configuration or dated local evidence,S06,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html
+M3,net,U,Find trim-level configuration or dated local evidence,S06,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html
+M3,soc,U,Find trim-level configuration or dated local evidence,S06,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html
+SEA,hud,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,nav,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,net,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,ota,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,rear,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,screen,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,soc,U,Find trim-level configuration or dated local evidence,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+ET5,key,A,Confirm trim entitlement and software rollout,S05,https://www.nio.com/news/20250525001
+ET5,screen,A,Confirm trim entitlement and software rollout,S05,https://www.nio.com/news/20250525001
+ET5,voice,A,Confirm trim entitlement and software rollout,S05,https://www.nio.com/news/20250525001
+G7,hud,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,key,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,nav,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,ota,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,rear,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,remote,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,screen,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,soc,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+G7,voice,A,Confirm trim entitlement and software rollout,S02,https://www.xiaopeng.com/G7_2026/configuration.html
+L6,voice,A,Confirm trim entitlement and software rollout,S04,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv
+M03,key,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,nav,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,net,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,ota,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,remote,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,screen,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,soc,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M03,voice,A,Confirm trim entitlement and software rollout,S01,https://www.xiaopeng.com/m03_2026/configuration.html
+M3,key,A,Confirm trim entitlement and software rollout,S08,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-E004FAB7-1C71-448F-9492-CACF301304D2.html
+M3,nav,A,Confirm trim entitlement and software rollout,S07,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-EA1715B0-A3A6-454E-995A-8AA2C3A32D44.html
+M3,ota,A,Confirm trim entitlement and software rollout,S10,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html
+M3,rear,A,Confirm trim entitlement and software rollout,S06,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html
+M3,remote,A,Confirm trim entitlement and software rollout,S09,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-F6E2CD5E-F226-4167-AC48-BD021D1FFDAB.html
+M3,screen,A,Confirm trim entitlement and software rollout,S06,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html
+M3,voice,A,Confirm trim entitlement and software rollout,S07,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-EA1715B0-A3A6-454E-995A-8AA2C3A32D44.html
+SEA,key,A,Confirm trim entitlement and software rollout,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,remote,A,Confirm trim entitlement and software rollout,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia
+SEA,voice,A,Confirm trim entitlement and software rollout,S03,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia

@@ -1,4 +1,15 @@
-# China NEV Seating Features & Supplier Opportunities
+# China NEV Market Intelligence
+
+Two independent research workstreams on China's NEV market, built from public sources:
+
+| Workstream | Dashboard | Brief |
+|---|---|---|
+| **Cockpit & connected services:** feature evidence matrix across six model snapshots, price ladder, service entitlement and monetization | [Open](https://jin010128-cmd.github.io/nev-seat-market-insights/cockpit/) | [`cockpit/`](cockpit/) |
+| **Seating features & supplier opportunities:** configuration move-down, market sizing, price stress test, sales forecasting (below) | [Open](https://jin010128-cmd.github.io/nev-seat-market-insights/) | [`report/`](report/) |
+
+---
+
+## Seating Features & Supplier Opportunities
 
 **Jin Ting** · independent research · data as of 24 Dec 2026 · public sources only, not an official company forecast
 
@@ -26,7 +37,8 @@
 ## Repository layout
 
 ```
-├── docs/index.html          interactive dashboard (GitHub Pages)
+├── docs/index.html          seating dashboard (GitHub Pages); docs/cockpit/ = cockpit dashboard
+├── cockpit/                 cockpit & connected-services workstream (data, SQL checks, brief)
 ├── report/                  research report (PDF + HTML source), presentation (PPTX), chart script
 └── analysis/
     ├── monthly_sales.csv            390 monthly wholesale records, source URL on every row
