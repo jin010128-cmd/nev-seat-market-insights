@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>China NEV Seating Features & Supplier Opportunities | Jin Ting</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F3F6F7;color:#16263A;font:15px/1.55 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#12364A;color:#F3F6F7;padding:26px max(20px,calc((100vw - 1200px)/2)) 22px}
+header .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header h1{margin:0;font-size:24px;line-height:1.3}
+header p{color:#BFD3DC;margin:6px 0 0;font-size:14px}
+.lang{display:flex;border:1px solid #5F8193;border-radius:6px;overflow:hidden}
+.lang button{background:transparent;color:#DCE8EE;border:0;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.lang button.on{background:#F3F6F7;color:#12364A;font-weight:600}
+main{max-width:1240px;margin:auto;padding:20px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+nav button{font:inherit;font-size:14px;border:1px solid #B9CBD2;border-radius:6px;background:#fff;padding:8px 14px;color:#12364A;cursor:pointer}
+nav button.on{background:#13707A;color:#fff;border-color:#13707A}
+section{display:none}section.on{display:block}
+.card{background:#fff;border:1px solid #D7E3E7;border-radius:8px;padding:18px 20px;margin:0 0 16px}
+h2{font-size:18px;margin:0 0 10px}h3{font-size:15px;margin:14px 0 6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 16px}
+.kpi{background:#fff;border:1px solid #D7E3E7;border-radius:8px;padding:14px 16px}
+.kpi b{display:block;font-size:26px;color:#13707A;line-height:1.2}
+.kpi.warn b{color:#A85A14}
+.kpi span{font-size:13px;color:#4E6672}
+.note{font-size:13px;color:#4E6672;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #E1EAED}
+th{background:#ECF2F4;white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.scroller{overflow:auto;max-height:520px}
+.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:0 0 12px;font-size:14px}
+select{font:inherit;font-size:14px;border:1px solid #B9CBD2;border-radius:6px;background:#fff;padding:6px 10px;color:#12364A}
+input[type=range]{accent-color:#13707A;vertical-align:middle}
+canvas{width:100%;height:300px;display:block}
+.bars .row{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.track{background:#E6EEF0;border-radius:4px;height:14px;position:relative}
+.fill{background:#13707A;height:14px;border-radius:4px}
+.fill.alt{background:#A85A14}
+.band{display:flex;height:40px;border-radius:6px;overflow:hidden;margin:6px 0}
+.band div{color:#fff;font-size:12.5px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.find{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 0;border-top:1px solid #E1EAED}
+.find i{font-style:normal;font-weight:700;color:#13707A;font-size:18px}
+.find p{margin:2px 0 0;color:#3A4E5A;font-size:14px}
+.links a{display:inline-block;margin:4px 10px 4px 0}
+a{color:#0B6E78}
+.tag{display:inline-block;white-space:nowrap;font-size:11.5px;padding:1px 7px;border-radius:10px;background:#ECF2F4;color:#3A4E5A}
+.tag.s{background:#DCEFEA;color:#0E5A52}.tag.o{background:#FBEBD9;color:#8A4A10}.tag.n{background:#F1E1DE;color:#7A2F22}
+td.pos{background:#DCEFEA}td.neg{background:#F7E5E1}
+footer{max-width:1240px;margin:auto;padding:0 20px 28px;color:#4E6672;font-size:13px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.bars .row{grid-template-columns:96px 1fr 54px}header h1{font-size:20px}}
+</style></head>
+<body>
+<header><div class="top"><div><h1 data-t="title"></h1><p data-t="subtitle"></p></div>
+<div class="lang"><button id="lang-en">English</button><button id="lang-zh">中文</button></div></div></header>
+<main>
+<nav id="nav">
+<button data-tab="overview" class="on" data-t="tab_overview"></button>
+<button data-tab="structure" data-t="tab_structure"></button>
+<button data-tab="config" data-t="tab_config"></button>
+<button data-tab="market" data-t="tab_market"></button>
+<button data-tab="model" data-t="tab_model"></button>
+<button data-tab="scenario" data-t="tab_scenario"></button>
+</nav>
+
+<section id="overview" class="on">
+<div class="kpis" id="ovKpi"></div>
+<div class="card"><h2 data-t="ov_find"></h2><div id="ovFind"></div></div>
+<div class="grid2">
+<div class="card"><h2 data-t="ov_q"></h2><div id="ovQ"></div></div>
+<div class="card"><h2 data-t="ov_links"></h2><div class="links" id="ovLinks"></div><p class="note" data-t="ov_scope"></p></div>
+</div>
+</section>
+
+<section id="structure">
+<div class="card"><h2 data-t="st_market"></h2><div class="kpis" id="stKpi"></div><p class="note" data-t="st_market_note"></p></div>
+<div class="card"><h2 data-t="st_band"></h2><div class="band" id="bandBar"></div><p class="note" data-t="st_band_note"></p></div>
+<div class="card"><h2 data-t="st_size"></h2><p class="note" data-t="st_size_note"></p>
+<p class="note"><span class="tag s" style="background:#13707A;color:#fff">&nbsp;</span> <span data-t="lg_base"></span> &nbsp; <span class="tag o" style="background:#A85A14;color:#fff">&nbsp;</span> <span data-t="lg_up"></span></p><div class="grid2"><div><h3 data-t="by_band"></h3><div class="bars" id="sizeBand"></div></div><div><h3 data-t="by_feature"></h3><div class="bars" id="sizeFeat"></div></div></div></div>
+<div class="card"><h2 data-t="st_stress"></h2><p class="note" data-t="st_stress_note"></p>
+<div class="controls"><label><span data-t="realization"></span> <input id="real" type="range" min="0" max="100" step="5" value="100"> <b id="realV"></b></label>
+<label><span data-t="discount"></span> <input id="disc" type="range" min="0" max="40" step="5" value="0"> <b id="discV"></b></label></div>
+<div class="kpis" id="stressKpi"></div><div style="overflow:auto"><table id="stressTable"></table></div><p class="note" data-t="st_cells"></p></div>
+</section>
+
+<section id="config">
+<div class="card"><h2 data-t="cf_track"></h2><p class="note" data-t="cf_track_note"></p><div class="scroller" id="candTable"></div></div>
+<div class="card"><h2 data-t="cf_trim"></h2><div class="controls"><label><span data-t="model"></span> <select id="cfModel"></select></label><label><span data-t="year"></span> <select id="cfYear"></select></label></div>
+<p class="note" data-t="cf_trim_note"></p><div class="scroller" id="cfTable"></div></div>
+</section>
+
+<section id="market">
+<div class="kpis" id="mkKpi"></div>
+<div class="card"><div class="controls"><h2 style="margin:0" data-t="mk_trend"></h2><label><span data-t="model"></span> <select id="mkModel"></select></label></div>
+<canvas id="chart"></canvas><p class="note" data-t="mk_note"></p></div>
+<div class="card"><h2 data-t="mk_ytd"></h2><div class="scroller" id="mkTable"></div></div>
+</section>
+
+<section id="model">
+<div class="kpis" id="mdKpi"></div>
+<div class="card"><div class="controls"><h2 style="margin:0" data-t="md_wape"></h2><label><span data-t="stage"></span> <select id="stage"></select></label></div>
+<div class="bars" id="mdBars"></div><p class="note" data-t="md_note"></p></div>
+<div class="card"><h2 data-t="md_review"></h2><p class="note" data-t="md_review_note"></p><div class="scroller" id="mdReview"></div></div>
+<div class="card"><h2 data-t="md_fc"></h2><div class="controls"><label><span data-t="model"></span> <select id="fcModel"></select></label></div><div class="scroller" id="fcTable"></div></div>
+</section>
+
+<section id="scenario">
+<div class="card"><h2 data-t="sc_params"></h2><div class="controls">
+<label><span data-t="feature"></span> <select id="feat"></select></label>
+<label><span data-t="vol_factor"></span> <input id="vol" type="range" min="60" max="150" value="100"> <b id="volV"></b></label>
+<label><span data-t="trim_share"></span> <input id="rate" type="range" min="0" max="100" value="45"> <b id="rateV"></b></label></div>
+<p class="note" data-t="sc_note"></p></div>
+<div class="kpis" id="scKpi"></div>
+<div class="card"><h2 data-t="sc_table"></h2><div class="scroller" id="scTable"></div><p class="note" data-t="sc_unit"></p></div>
+</section>
+</main>
+<footer data-t="footer"></footer>
+
+<script>
+const D=__DATA__;
+const REPO='https://github.com/jin010128-cmd/nev-seat-market-insights';
+const T={en:{
+title:'China NEV Seating Features & Supplier Opportunities',
+subtitle:'Independent research by Jin Ting · data as of 24 Dec 2026 · public sources and stated assumptions; not an official company forecast',
+tab_overview:'Overview',tab_structure:'Market & sizing',tab_config:'Configuration evidence',tab_market:'Sales trends',tab_model:'Forecast backtest',tab_scenario:'Feature demand scenarios',
+ov_find:'Key findings',ov_q:'Research questions',ov_links:'Report, slides and code',
+ov_scope:'Scope: 19-model screening list with 39 trim-level configuration records (11 models partially covered); 10 models with 390 monthly wholesale observations. Sizing uses assumed adoption rates and component values.',
+st_market:'Jan–Nov 2026: China NEV production side vs domestic demand',
+st_market_note:'Wholesale includes exports. Domestic wholesale = wholesale − exports, compared with the same period of 2025 (derived from CPCA year-on-year rates).',
+st_band:'2025 domestic NEV passenger-car sales by price band',
+st_band_note:'Total 13.005 million units; below RMB 150k = 6.576 million (50.6%). Source: CAAM data via People’s Daily.',
+st_size:'Supplier-side market for four comfort features (scenario)',
+st_size_note:'Value = price-band volume × assumed adoption × assumed supplier value per vehicle (front heating RMB 200, ventilation 500, massage 700, rear heating 150). Volume held at 2025 to isolate the configuration effect.',
+by_band:'By price band (RMB bn): base → upgrade',by_feature:'By feature (RMB bn): base → upgrade',
+st_stress:'Volume–price stress test',
+st_stress_note:'Upgrade realization and supplier price decline vary independently. Revenue break-even only, not supplier profit.',
+realization:'Upgrade realization',discount:'Component value decline',lg_base:'Base adoption',lg_up:'Upgrade scenario',st_cells:'Cells show scenario value in RMB bn; green = at or above the base (RMB 6.92bn), red = below.',c_srcchk:'Source check',yes:'yes',no:'—',
+cf_track:'19-model screening list: evidence tracker',
+cf_track_note:'Lowest verified price offering each feature (std = standard, opt = optional). “To verify” is not the same as “not available”. Entry = lowest observed entry trim.',
+cf_trim:'Trim-level evidence (39 records)',cf_trim_note:'S = standard, O = optional, N = not offered (verified), U = unknown or conflicting. Trim names and evidence notes are kept in the original Chinese.',
+mk_trend:'Monthly wholesale',mk_note:'Gasgoo model-level data on a CPCA wholesale basis (may include exports). Months without a verified record are left blank, not zero.',
+mk_ytd:'Jan–Nov cumulative and year-on-year change',
+md_wape:'Out-of-time backtest: WAPE (lower is better)',
+md_note:'Model selected on validation (HistGB + peer features); on the held-out test period the 3-month moving average (MA3) was best, so the model is used as an early-warning signal, not a point forecast.',
+md_review:'Review queue',md_review_note:'Seven models are flagged because the model differs from MA3 by more than 20% or its test WAPE exceeds 30%. The last column marks models whose configuration sources also need checking.',
+md_fc:'Next three months (Dec 2026 – Feb 2027)',
+sc_params:'Scenario inputs',sc_note:'S = standard on all observed trims (100%); T = available on some trims (slider); N = verified not offered (0%); E/U = insufficient evidence, not estimated. All shares are assumptions.',
+sc_table:'Feature demand by model (vehicle-equivalents, next three months)',sc_unit:'Units are vehicles fitted with the feature, not seat units, orders or revenue. Unknown exposure is shown separately.',
+feature:'Feature',vol_factor:'Volume factor',trim_share:'Share of trims with feature',model:'Model',year:'Model year',stage:'Stage',all:'All',
+footer:'Data, code and report: <a href="'+REPO+'">github.com/jin010128-cmd/nev-seat-market-insights</a> · Public sources only; no FORVIA or other company internal data.',
+test:'Test',validation:'Validation',
+k_export:'Exports’ share of NEV wholesale, Jan–Nov 2026 (2025: 15.6%)',k_dom:'Domestic wholesale YoY, Jan–Nov 2026',k_band:'Share of 2025 NEV sales below RMB 150k',
+k_size:'Comfort-feature market: base → upgrade scenario',k_be:'Component value decline that offsets the full upgrade uplift',k_fc:'Test WAPE: MA3 vs HistGB (validation winner)',
+wholesale:'Wholesale',exports:'Exports',retail:'Domestic retail',domestic:'Domestic wholesale YoY',
+scen_value:'Scenario value',vs_base:'vs base (RMB 6.92bn)',breakeven:'Break-even decline',
+models:'Models',ytd26:'Jan–Nov 2026',ytd25:'Jan–Nov 2025',yoy:'YoY',
+best:'Best method in stage',minw:'Lowest WAPE',points:'Forecast points',methods:'Methods compared',
+c_model:'Model',c_sales:'2025 sales (10k)',c_year:'Year',c_entry:'Entry price (RMB 10k)',c_entryf:'Entry trim H/V/M/R',c_heat:'Front heating',c_vent:'Front ventilation',c_mass:'Massage',c_rear:'Rear heating',c_src:'Sources',
+c_trim:'Trim',c_price:'MSRP (RMB 10k)',c_isentry:'Entry',c_evid:'Evidence note',c_month:'Month',c_method:'Method',c_pred:'Forecast',
+c_gap:'Model vs MA3',c_wape:'Test WAPE',c_flag:'Review reason',f_data:'forecast gap / error',f_src:'source coverage',
+c_code:'Evidence',c_q:'Scenario volume',c_known:'Fitted (estimated)',c_unknown:'Unknown exposure',not_est:'not estimated',
+sc_total:'Forecast volume, all models',sc_known:'Vehicles with feature (covered)',sc_unk:'Vehicles with unknown configuration',sc_cov:'Coverage of forecast volume',
+src:'source',tbv:'to verify',std:'std',opt:'opt',from:'from ',driver:' (driver)',
+},zh:{
+title:'中国新能源汽车座椅配置升级与供应商机会',
+subtitle:'金婷 个人研究 · 数据截至 2026-12-24 · 公开数据与明确假设，非企业官方预测',
+tab_overview:'概览',tab_structure:'市场结构与测算',tab_config:'配置证据',tab_market:'销量走势',tab_model:'预测回测',tab_scenario:'功能需求情景',
+ov_find:'核心结论',ov_q:'研究问题',ov_links:'报告、演示与代码',
+ov_scope:'范围：19 款筛选车型、39 条版本配置证据（11 款部分覆盖）；10 款车型 390 条月度批发记录。市场空间使用假设的装配率与单车价值。',
+st_market:'2026 年 1–11 月：中国生产端与国内需求',
+st_market_note:'批发含出口。国内批发 = 批发 − 出口，与 2025 年同期比较（同期值由乘联分会同比增速倒推）。',
+st_band:'2025 年国内新能源乘用车价格带',
+st_band_note:'合计 1,300.5 万辆；15 万元以下 657.6 万辆（50.6%）。来源：中汽协数据（人民日报转引）。',
+st_size:'四项座椅舒适功能的供应商侧市场（情景）',
+st_size_note:'市场空间 = 价格段销量 × 假设装配率 × 假设单车价值（前排加热 200 元、通风 500 元、按摩 700 元、后排加热 150 元）。销量固定为 2025 年，只看配置效应。',
+by_band:'按价格段（亿元）：基准 → 升级',by_feature:'按功能（亿元）：基准 → 升级',
+st_stress:'量价压力测试',st_stress_note:'升级实现度与供应商单车价值降幅独立变化；只是收入平衡点，不是企业利润平衡点。',
+realization:'升级实现度',discount:'单车价值降幅',lg_base:'基准装配率',lg_up:'升级情景',st_cells:'单元格为情景价值（亿元）；绿色 = 不低于基准 69.2 亿元，红色 = 低于基准。',c_srcchk:'来源待查',yes:'是',no:'—',
+cf_track:'19 款筛选车型证据追踪',cf_track_note:'各功能已核实的最低价版本（标配 / 选装）。“待核”不等于“无”。入门 = 已观察到的最低入门版本。',
+cf_trim:'逐版本配置证据（39 条）',cf_trim_note:'S 标配、O 选装、N 已核实无、U 未知或资料冲突。',
+mk_trend:'月度批发销量',mk_note:'盖世汽车车型销量（乘联会批发口径，可能含出口）。未查到的月份留空，不补零。',
+mk_ytd:'1–11 月累计与同比',
+md_wape:'时间外回测：WAPE（越低越好）',
+md_note:'验证集选出 HistGB+同行特征；独立测试期三月均值（MA3）最好，因此模型只用作预警，不作为单一预测值。',
+md_review:'复核清单',md_review_note:'模型与 MA3 差异超过 20% 或测试 WAPE 超过 30% 的 7 款车型列入复核；最后一列标出配置来源也需核查的车型。',
+md_fc:'未来三个月（2026.12–2027.02）',
+sc_params:'情景参数',sc_note:'S = 已观察版本均标配（100%）；T = 部分版本具备（使用滑块）；N = 已核实无（0%）；E/U = 证据不足，不估算。所有比例均为研究假设。',
+sc_table:'分车型功能需求（车辆当量，未来三个月）',sc_unit:'单位为装配该功能的车辆数，不是座椅件数、订单或收入；未知配置单列。',
+feature:'功能',vol_factor:'销量系数',trim_share:'带功能版本占比',model:'车型',year:'年款',stage:'阶段',all:'全部',
+footer:'数据、代码与报告：<a href="'+REPO+'">github.com/jin010128-cmd/nev-seat-market-insights</a> · 仅使用公开资料，无佛吉亚或其他企业内部数据。',
+test:'测试集',validation:'验证集',
+k_export:'2026 年 1–11 月出口占新能源批发（2025 年同期 15.6%）',k_dom:'2026 年 1–11 月国内批发同比',k_band:'2025 年 15 万元以下新能源销量占比',
+k_size:'舒适功能市场：基准 → 升级情景',k_be:'抵消全部升级增量的单车价值降幅',k_fc:'测试 WAPE：MA3 vs HistGB（验证集冠军）',
+wholesale:'批发',exports:'出口',retail:'国内零售',domestic:'国内批发同比',
+scen_value:'情景价值',vs_base:'相对基准 69.2 亿元',breakeven:'盈亏平衡降幅',
+models:'车型数',ytd26:'2026 年 1–11 月',ytd25:'2025 年同期',yoy:'同比',
+best:'当前阶段最佳方法',minw:'最小 WAPE',points:'评估点数',methods:'对比方法',
+c_model:'车型',c_sales:'2025 销量（万）',c_year:'年款',c_entry:'入门价（万）',c_entryf:'入门版 加热/通风/按摩/后排',c_heat:'前排加热',c_vent:'前排通风',c_mass:'按摩',c_rear:'后排加热',c_src:'来源',
+c_trim:'版本',c_price:'指导价（万）',c_isentry:'入门',c_evid:'证据说明',c_month:'月份',c_method:'方法',c_pred:'预测销量',
+c_gap:'模型 vs MA3',c_wape:'测试 WAPE',c_flag:'复核原因',f_data:'预测差异 / 误差',f_src:'来源覆盖',
+c_code:'证据分类',c_q:'情景销量',c_known:'已覆盖功能量',c_unknown:'未知量',not_est:'不估算',
+sc_total:'全部车型预测销量',sc_known:'已覆盖功能情景量',sc_unk:'未知配置车辆量',sc_cov:'预测量覆盖率',
+src:'来源',tbv:'待核',std:'标配',opt:'选装',from:'',driver:'（主驾）',
+}};
+const MODEL_EN={'海鸥':'BYD Seagull','海豚':'BYD Dolphin','元UP':'BYD Yuan UP','秦PLUS DM':'BYD Qin PLUS DM-i','秦L DM-i':'BYD Qin L DM-i','海豹06 DM-i':'BYD Seal 06 DM-i','宋Pro DM':'BYD Song Pro DM-i','宋PLUS DM':'BYD Song PLUS DM-i','宏光MINI EV':'Wuling Hongguang MINI EV','吉利星愿':'Geely Xingyuan','吉利熊猫':'Geely Panda','长安Lumin':'Changan Lumin','小鹏MONA M03':'XPeng MONA M03','小米SU7':'Xiaomi SU7','小米YU7':'Xiaomi YU7','理想L6':'Li Auto L6','问界M8':'AITO M8','Model Y':'Tesla Model Y','Model 3':'Tesla Model 3'};
+const FEAT={heat:['Front heating','前排加热'],vent:['Front ventilation','前排通风'],massage:['Massage','按摩'],rear_heat:['Rear heating','后排加热']};
+const FEATS=['heat','vent','massage','rear_heat'];
+const BAND_EN=['< RMB 100k','RMB 100–150k','RMB 150–200k','≥ RMB 200k'];
+let L='en';try{L=localStorage.getItem('lang')||(navigator.language||'').toLowerCase().startsWith('zh')&&'zh'||'en'}catch(e){}
+const $=id=>document.getElementById(id),n=x=>Number(x),t=k=>T[L][k]??k;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mn=m=>L==='en'?(MODEL_EN[m]||m):m;
+const fmt=x=>Math.round(x).toLocaleString(L==='en'?'en-US':'zh-CN');
+const pct=(x,d=1)=>(100*x).toFixed(d)+'%';
+const wanU=w=>L==='en'?(w/100).toFixed(2)+' m':w.toFixed(1)+' 万辆';
+const money=yi=>L==='en'?'RMB '+(yi/10).toFixed(2)+'bn':yi.toFixed(1)+' 亿元';
+const units=x=>L==='en'?fmt(x):(x/10000).toFixed(2)+' 万';
+function cell(s){ // translate tracker cell such as "8.68标配", "11.98起选装", "7.29标配（主驾）", "待核"
+  s=String(s||'');if(!s||s==='待核')return '<span class="tag">'+t('tbv')+'</span>';
+  let m=s.match(/^([\d.]+)(起选装|标配)(（主驾）)?$/);if(!m)return esc(s);
+  let o=m[2]==='起选装';return '<span class="tag '+(o?'o':'s')+'">'+(o?t('from'):'')+m[1]+' '+(o?t('opt'):t('std'))+(m[3]?t('driver'):'')+'</span>';}
+function code(c){let k={S:'s',O:'o',N:'n'}[c]||'';return '<span class="tag '+k+'">'+esc(c)+'</span>'}
+function table(id,h,rows,numCols=[]){$(id).innerHTML='<table><thead><tr>'+h.map((x,i)=>'<th'+(numCols.includes(i)?' class="num"':'')+'>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>'<td'+(numCols.includes(i)?' class="num"':'')+'>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function kpis(id,items){$(id).innerHTML=items.map(([v,l,w])=>'<div class="kpi'+(w?' warn':'')+'"><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join('')}
+function bars(id,rows,max){$(id).innerHTML=rows.map(([lab,a,b])=>'<div class="row"><span>'+esc(lab)+'</span><div><div class="track"><div class="fill" style="width:'+(100*a/max)+'%"></div></div><div class="track" style="margin-top:3px"><div class="fill alt" style="width:'+(100*b/max)+'%"></div></div></div><b>'+(L==='en'?(a/10).toFixed(1)+'→'+(b/10).toFixed(1):a.toFixed(1)+'→'+b.toFixed(1))+'</b></div>').join('')}
+function opts(id,vals,all,labelFn=x=>x){let cur=$(id).value;$(id).innerHTML=(all?'<option value="">'+t('all')+'</option>':'')+vals.map(v=>'<option value="'+esc(v)+'">'+esc(labelFn(v))+'</option>').join('');if([...$(id).options].some(o=>o.value===cur))$(id).value=cur}
+const V=D.v31,M=V.market,metric=(s,m)=>n(D.metrics.find(r=>r.stage===s&&r.method===m).WAPE);
+
+function overview(){
+  kpis('ovKpi',[[pct(M.export/M.wholesale),t('k_export')],[pct(M.domestic/M.prior_domestic-1),t('k_dom'),1],['50.6%',t('k_band')],
+   [L==='en'?'RMB '+(V.base/10).toFixed(1)+'→'+(V.upgrade/10).toFixed(1)+'bn':V.base.toFixed(1)+'→'+V.upgrade.toFixed(1)+' 亿元',t('k_size')],
+   [pct(V.break_even),t('k_be'),1],[pct(metric('test','MA3'))+' vs '+pct(metric('test','HistGB+peer')),t('k_fc')]]);
+  const F={en:[
+   ['Domestic demand is flat-to-down; growth is exports.','NEV wholesale rose by about 1.34 million units in Jan–Nov 2026, while exports rose by about 2.87 million. Wholesale net of exports fell about 13% year on year, so suppliers should plan for customers’ overseas plants as well as domestic lines.'],
+   ['Heating and ventilation have reached RMB 70–100k cars; massage is following.','Within the same model, the cheapest trim with heating + ventilation on the BYD Yuan UP fell from RMB 119.8k to 94.8k; the 2027 BYD Seagull at RMB 72.9k offers ventilation and driver massage.'],
+   ['Half of the upgrade value comes from cars below RMB 150k.','Holding 2025 volume fixed, the four features’ supplier-side market moves from about RMB 6.9bn to 9.9bn (+43%) under the upgrade scenario; ventilation and massage add the most.'],
+   ['Price pressure can erase the uplift.','A 30.3% fall in supplier value per vehicle would offset the full upgrade uplift — cost-down modules matter as much as new features.'],
+   ['Simple baselines beat complex models on test.','HistGB with peer features won on validation (29.8% vs 39.9% WAPE) but lagged MA3 on the test period (26.0% vs 22.5%); it is used to flag seven models for review.']],
+  zh:[
+   ['国内存量竞争，增量来自出口。','2026 年 1–11 月新能源批发增加约 134 万辆，出口增加约 287 万辆，扣除出口后国内批发同比约 −13%；供应商需要同时规划客户的海外工厂。'],
+   ['加热、通风已进入 7–10 万元车型，按摩开始跟进。','同车型内，元UP 加热+通风最低价版本从 11.98 万元降至 9.48 万元；海鸥 2027 款 7.29 万元已有通风与主驾按摩。'],
+   ['一半的升级增量来自 15 万元以下车型。','2025 年销量不变时，四项功能供应商侧市场从约 69 亿元增至约 99 亿元（+43%），通风和按摩贡献最大。'],
+   ['价格压力可能抵消增量。','供应商单车价值下降 30.3% 即可抵消全部升级增量，降本模块与新功能同样重要。'],
+   ['测试期简单基线优于复杂模型。','HistGB+同行特征在验证集最优（WAPE 29.8% vs 39.9%），测试期不及 MA3（26.0% vs 22.5%），因此用于标记 7 款需复核车型。']]}[L];
+  $('ovFind').innerHTML=F.map((f,i)=>'<div class="find"><i>0'+(i+1)+'</i><div><b>'+f[0]+'</b><p>'+f[1]+'</p></div></div>').join('');
+  const Q={en:['Where is demand: domestic or export, and in which price bands?','How far have seat comfort features moved down the price ladder?','How large is the supplier-side market, and how sensitive is it to price pressure?','Can monthly sales forecasts support planning, and which models need review?'],
+  zh:['需求在哪：国内还是出口，集中在哪些价格段？','座椅舒适功能下沉到了什么价位？','供应商侧市场有多大，对价格压力有多敏感？','月度销量预测能否支撑规划，哪些车型需要复核？']}[L];
+  $('ovQ').innerHTML='<ol style="margin:0;padding-left:20px">'+Q.map(q=>'<li style="margin:4px 0">'+q+'</li>').join('')+'</ol>';
+  $('ovLinks').innerHTML=[['report/',L==='en'?'Research report (PDF, Chinese)':'研究报告（PDF）'],['report/',L==='en'?'Presentation (PPTX)':'演示文稿（PPTX）'],['analysis/',L==='en'?'Reproducible code & data':'可复现代码与数据'],['',L==='en'?'GitHub repository':'GitHub 仓库']].map(([p,l])=>'<a href="'+REPO+(p?'/tree/main/'+p:'')+'" target="_blank" rel="noopener">'+l+' ↗</a>').join('<br>');
+}
+function structure(){
+  kpis('stKpi',[[wanU(M.wholesale),t('wholesale')+' (+'+pct(M.wholesale_yoy)+')'],[wanU(M.export),t('exports')+' (+'+pct(M.export_yoy)+')'],[wanU(M.retail),t('retail')+' ('+pct(M.retail_yoy)+')'],[pct(M.domestic/M.prior_domestic-1),t('domestic'),1]]);
+  const cols=['#2F5D6E','#13707A','#3D7A62','#6A7489'],tot=V.volume.reduce((a,b)=>a+b,0);
+  $('bandBar').innerHTML=V.volume.map((v,i)=>'<div style="flex:'+v+';background:'+cols[i]+'">'+(L==='en'?BAND_EN[i]+'<br>'+(v/100).toFixed(2)+'m':V.band[i]+' '+v+'万')+' · '+pct(v/tot)+'</div>').join('');
+  let mx=Math.max(...V.by_band.map(r=>r.upgrade_yi),...V.by_feature.map(r=>r.upgrade_yi));
+  bars('sizeBand',V.by_band.map((r,i)=>[L==='en'?BAND_EN[i]:r.band,r.base_yi,r.upgrade_yi]),mx);
+  bars('sizeFeat',V.by_feature.map((r,i)=>[FEAT[FEATS[i]][L==='en'?0:1],r.base_yi,r.upgrade_yi]),mx);
+  stress();
+}
+function stress(){
+  const B=V.base,U=V.upgrade,r=n($('real').value)/100,d=n($('disc').value)/100,tt=B+r*(U-B),v=tt*(1-d);
+  $('realV').textContent=Math.round(r*100)+'%';$('discV').textContent=Math.round(d*100)+'%';
+  kpis('stressKpi',[[money(v),t('scen_value')],[(v>=B?'+':'')+pct(v/B-1),t('vs_base'),v<B],[pct(1-B/tt),t('breakeven')]]);
+  const lv=[0,.25,.5,.75,1],ds=[0,.1,.2,.3,.4];
+  $('stressTable').innerHTML='<thead><tr><th>'+t('realization')+' \\ '+t('discount')+'</th>'+ds.map(x=>'<th class="num">'+pct(x,0)+'</th>').join('')+'</tr></thead><tbody>'+lv.map(a=>'<tr><th>'+pct(a,0)+'</th>'+ds.map(x=>{let val=(B+a*(U-B))*(1-x);return '<td class="num '+(val>=B?'pos':'neg')+'">'+(L==='en'?(val/10).toFixed(2):val.toFixed(1))+'</td>'}).join('')+'</tr>').join('')+'</tbody>';
+}
+function config(){
+  table('candTable',[t('c_model'),t('c_sales'),t('c_year'),t('c_entry'),t('c_entryf'),t('c_heat'),t('c_vent'),t('c_mass'),t('c_rear'),t('c_src')],
+   D.candidates.map(r=>[esc(mn(r.model)),esc(r.candidate_sales_wan),r.year==='待核'?cell(''):esc(r.year),r.entry_price_wan==='待核'?cell(''):esc(r.entry_price_wan),r.entry_features==='待核'?cell(''):esc(r.entry_features),cell(r.heat),cell(r.vent),cell(r.massage),cell(r.rear),
+   (r.source_urls||'').split(' | ').filter(Boolean).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+t('src')+' '+(i+1)+'</a>').join(' ')]),[1,3]);
+  opts('cfModel',[...new Set(D.config.map(r=>r.model))].sort(),true,mn);opts('cfYear',[...new Set(D.config.map(r=>r.year))].sort().reverse(),true);
+  const rows=D.config.filter(r=>(!$('cfModel').value||r.model===$('cfModel').value)&&(!$('cfYear').value||r.year===$('cfYear').value));
+  table('cfTable',[t('c_model'),t('c_year'),t('c_trim'),t('c_price'),t('c_isentry'),'H','V','M','R',t('c_evid'),t('c_src')],
+   rows.map(r=>[esc(mn(r.model)),esc(r.year),esc(r.trim),esc(r.price_wan),esc(r.entry),code(r.heat),code(r.vent),code(r.massage),code(r.rear_heat),esc(r.evidence),'<a href="'+esc(r.source_url)+'" target="_blank" rel="noopener">'+t('src')+'</a>']),[3]);
+}
+const MODELS=[...new Set(D.sales.map(r=>r.model))].sort();
+function market(){
+  opts('mkModel',MODELS,true,mn);
+  const rows=D.opportunity.filter(r=>!$('mkModel').value||r.model===$('mkModel').value),a=rows.reduce((s,r)=>s+n(r.ytd_2026),0),b=rows.reduce((s,r)=>s+n(r.ytd_2025),0);
+  kpis('mkKpi',[[rows.length,t('models')],[units(a),t('ytd26')],[units(b),t('ytd25')],[(a>=b?'+':'')+pct(a/b-1),t('yoy'),a<b]]);
+  table('mkTable',[t('c_model'),t('ytd25'),t('ytd26'),t('yoy')],rows.sort((x,y)=>n(y.ytd_2026)-n(x.ytd_2026)).map(r=>[esc(mn(r.model)),fmt(n(r.ytd_2025)),fmt(n(r.ytd_2026)),(n(r.yoy)>=0?'+':'')+pct(n(r.yoy))]),[1,2,3]);
+  draw();
+}
+function draw(){
+  const c=$('chart'),w=c.clientWidth;if(w<1)return;const h=300,dpr=window.devicePixelRatio||1;c.width=w*dpr;c.height=h*dpr;const x=c.getContext('2d');x.scale(dpr,dpr);
+  const m=$('mkModel').value,g={};D.sales.filter(r=>(!m||r.model===m)&&r.sales!=='').forEach(r=>{let q=g[r.month]??={s:0,c:0};q.s+=n(r.sales);q.c++});
+  const arr=Object.entries(g).sort().filter(([k,q])=>m||q.c===MODELS.length);if(!arr.length)return;
+  const L0=64,R0=14,T0=12,B0=32,mx=Math.max(...arr.map(a=>a[1].s))*1.12;x.font='11px system-ui';x.fillStyle='#4E6672';x.strokeStyle='#E1EAED';
+  for(let i=0;i<=4;i++){let y=T0+(h-T0-B0)*i/4;x.beginPath();x.moveTo(L0,y);x.lineTo(w-R0,y);x.stroke();x.fillText(fmt(mx*(1-i/4)),4,y+4)}
+  x.strokeStyle='#13707A';x.lineWidth=2.4;x.beginPath();arr.forEach(([k,q],i)=>{let px=L0+(w-L0-R0)*i/Math.max(1,arr.length-1),py=T0+(h-T0-B0)*(1-q.s/mx);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+  const step=Math.max(1,Math.ceil(arr.length/8));arr.forEach(([k],i)=>{if(i%step===0)x.fillText(k,L0+(w-L0-R0)*i/Math.max(1,arr.length-1)-18,h-10)});
+}
+function model(){
+  opts('stage',['test','validation'],false,t);opts('fcModel',MODELS,false,mn);
+  const rows=D.metrics.filter(r=>r.stage===$('stage').value).sort((a,b)=>n(a.WAPE)-n(b.WAPE));
+  kpis('mdKpi',[[rows[0].method,t('best')],[pct(n(rows[0].WAPE)),t('minw')],[Math.round(n(rows[0].n)),t('points')],[rows.length,t('methods')]]);
+  $('mdBars').innerHTML=rows.map(r=>'<div class="row"><span>'+esc(r.method)+'</span><div class="track"><div class="fill'+(r.method==='HistGB+peer'?' alt':'')+'" style="width:'+Math.min(100,n(r.WAPE)*200)+'%"></div></div><b>'+pct(n(r.WAPE))+'</b></div>').join('');
+  const rq=D.review.filter(r=>r.data_review==='True');
+  table('mdReview',[t('c_model'),t('c_gap'),t('c_wape'),t('c_srcchk')],rq.map(r=>[esc(mn(r.model)),(n(r.forecast_gap)>=0?'+':'')+pct(n(r.forecast_gap)),pct(n(r.WAPE)),r.source_review==='True'?t('yes'):t('no')]),[1,2]);
+  const f=D.forecast.filter(r=>r.model===$('fcModel').value);
+  table('fcTable',[t('c_model'),t('c_month'),t('c_method'),t('c_pred')],f.map(r=>[esc(mn(r.model)),r.month,esc(r.method),fmt(n(r.prediction))]),[3]);
+}
+function scenario(){
+  opts('feat',FEATS,false,k=>FEAT[k][L==='en'?0:1]);
+  const v=n($('vol').value)/100,tr=n($('rate').value)/100,f=$('feat').value;$('volV').textContent=pct(v,0);$('rateV').textContent=pct(tr,0);
+  let known=0,unk=0,tot=0;const rows=D.demand.filter(r=>r.feature===f).map(r=>{let q=n(r.next3)*v,has=['S','T','N'].includes(r.code),d=has?q*(r.code==='S'?1:r.code==='T'?tr:0):null;tot+=q;if(has)known+=d;else unk+=q;return [esc(mn(r.model)),code(r.code),fmt(q),d===null?t('not_est'):fmt(d),has?'—':fmt(q)]});
+  kpis('scKpi',[[units(tot),t('sc_total')],[units(known),t('sc_known')],[units(unk),t('sc_unk'),1],[pct(1-unk/tot),t('sc_cov')]]);
+  table('scTable',[t('c_model'),t('c_code'),t('c_q'),t('c_known'),t('c_unknown')],rows,[2,3,4]);
+}
+function render(){
+  document.documentElement.lang=L==='en'?'en':'zh-CN';document.title=t('title')+' | '+(L==='en'?'Jin Ting':'金婷');
+  document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=t(e.dataset.t));
+  $('lang-en').classList.toggle('on',L==='en');$('lang-zh').classList.toggle('on',L==='zh');
+  overview();structure();config();market();model();scenario();
+}
+function setLang(l){L=l;try{localStorage.setItem('lang',l)}catch(e){}render()}
+$('lang-en').onclick=()=>setLang('en');$('lang-zh').onclick=()=>setLang('zh');
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('nav button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.tab).classList.add('on');if(b.dataset.tab==='market')draw()});
+$('real').oninput=$('disc').oninput=stress;$('cfModel').onchange=$('cfYear').onchange=config;$('mkModel').onchange=market;$('stage').onchange=$('fcModel').onchange=model;$('feat').onchange=$('vol').oninput=$('rate').oninput=scenario;window.addEventListener('resize',draw);
+render();
+</script></body></html>

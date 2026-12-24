@@ -1,0 +1,520 @@
+{
+  "market": {
+    "period": "2026年1–11月",
+    "wholesale": 1512.5,
+    "export": 502.1,
+    "retail": 1012.0,
+    "wholesale_yoy": 0.097,
+    "export_yoy": 1.336,
+    "retail_yoy": -0.12,
+    "prior_wholesale": 1378.7602552415678,
+    "prior_export": 214.94006849315068,
+    "domestic": 1010.4,
+    "prior_domestic": 1163.8201867484172
+  },
+  "band": [
+    "<10万",
+    "10–15万",
+    "15–20万",
+    "≥20万"
+  ],
+  "volume": [
+    302.7,
+    354.9,
+    339.2,
+    303.7
+  ],
+  "features": [
+    "前排加热",
+    "前排通风",
+    "前排按摩",
+    "后排加热"
+  ],
+  "prices": [
+    200,
+    500,
+    700,
+    150
+  ],
+  "base_rate": [
+    [
+      0.3,
+      0.55,
+      0.75,
+      0.95
+    ],
+    [
+      0.15,
+      0.35,
+      0.55,
+      0.85
+    ],
+    [
+      0.02,
+      0.08,
+      0.2,
+      0.5
+    ],
+    [
+      0,
+      0.03,
+      0.15,
+      0.7
+    ]
+  ],
+  "upgrade_rate": [
+    [
+      0.55,
+      0.8,
+      0.9,
+      0.98
+    ],
+    [
+      0.35,
+      0.6,
+      0.75,
+      0.92
+    ],
+    [
+      0.08,
+      0.2,
+      0.4,
+      0.65
+    ],
+    [
+      0,
+      0.08,
+      0.3,
+      0.8
+    ]
+  ],
+  "base": 69.19592499999999,
+  "upgrade": 99.27702,
+  "break_even": 0.3030015909019026,
+  "by_feature": [
+    {
+      "feature": "前排加热",
+      "base_yi": 16.5784,
+      "upgrade_yi": 21.066219999999998
+    },
+    {
+      "feature": "前排通风",
+      "base_yi": 30.716249999999995,
+      "upgrade_yi": 42.63445
+    },
+    {
+      "feature": "前排按摩",
+      "base_yi": 17.78952,
+      "upgrade_yi": 29.979670000000002
+    },
+    {
+      "feature": "后排加热",
+      "base_yi": 4.111755,
+      "upgrade_yi": 5.59668
+    }
+  ],
+  "by_band": [
+    {
+      "band": "<10万",
+      "base_yi": 4.510229999999999,
+      "upgrade_yi": 10.32207
+    },
+    {
+      "band": "10–15万",
+      "base_yi": 12.261795,
+      "upgrade_yi": 21.71988
+    },
+    {
+      "band": "15–20万",
+      "base_yi": 19.927999999999997,
+      "upgrade_yi": 29.8496
+    },
+    {
+      "band": "≥20万",
+      "base_yi": 32.4959,
+      "upgrade_yi": 37.38547
+    }
+  ],
+  "stress": [
+    {
+      "realization": 0,
+      "discount": 0,
+      "value_yi": 69.19592499999999,
+      "change_vs_base": 0.0
+    },
+    {
+      "realization": 0,
+      "discount": 0.1,
+      "value_yi": 62.27633249999999,
+      "change_vs_base": -0.09999999999999998
+    },
+    {
+      "realization": 0,
+      "discount": 0.2,
+      "value_yi": 55.356739999999995,
+      "change_vs_base": -0.19999999999999996
+    },
+    {
+      "realization": 0,
+      "discount": 0.3,
+      "value_yi": 48.43714749999999,
+      "change_vs_base": -0.30000000000000004
+    },
+    {
+      "realization": 0,
+      "discount": 0.4,
+      "value_yi": 41.517554999999994,
+      "change_vs_base": -0.4
+    },
+    {
+      "realization": 0.25,
+      "discount": 0,
+      "value_yi": 76.71619874999999,
+      "change_vs_base": 0.10868087607760146
+    },
+    {
+      "realization": 0.25,
+      "discount": 0.1,
+      "value_yi": 69.044578875,
+      "change_vs_base": -0.0021872115301585504
+    },
+    {
+      "realization": 0.25,
+      "discount": 0.2,
+      "value_yi": 61.372958999999994,
+      "change_vs_base": -0.11305529913791879
+    },
+    {
+      "realization": 0.25,
+      "discount": 0.3,
+      "value_yi": 53.70133912499999,
+      "change_vs_base": -0.22392338674567902
+    },
+    {
+      "realization": 0.25,
+      "discount": 0.4,
+      "value_yi": 46.02971924999999,
+      "change_vs_base": -0.33479147435343914
+    },
+    {
+      "realization": 0.5,
+      "discount": 0,
+      "value_yi": 84.23647249999999,
+      "change_vs_base": 0.21736175215520293
+    },
+    {
+      "realization": 0.5,
+      "discount": 0.1,
+      "value_yi": 75.81282524999999,
+      "change_vs_base": 0.09562557693968254
+    },
+    {
+      "realization": 0.5,
+      "discount": 0.2,
+      "value_yi": 67.389178,
+      "change_vs_base": -0.026110598275837615
+    },
+    {
+      "realization": 0.5,
+      "discount": 0.3,
+      "value_yi": 58.96553074999999,
+      "change_vs_base": -0.147846773491358
+    },
+    {
+      "realization": 0.5,
+      "discount": 0.4,
+      "value_yi": 50.54188349999999,
+      "change_vs_base": -0.2695829487068784
+    },
+    {
+      "realization": 0.75,
+      "discount": 0,
+      "value_yi": 91.75674624999999,
+      "change_vs_base": 0.3260426282328044
+    },
+    {
+      "realization": 0.75,
+      "discount": 0.1,
+      "value_yi": 82.58107162499999,
+      "change_vs_base": 0.19343836540952375
+    },
+    {
+      "realization": 0.75,
+      "discount": 0.2,
+      "value_yi": 73.405397,
+      "change_vs_base": 0.06083410258624333
+    },
+    {
+      "realization": 0.75,
+      "discount": 0.3,
+      "value_yi": 64.229722375,
+      "change_vs_base": -0.07177016023703697
+    },
+    {
+      "realization": 0.75,
+      "discount": 0.4,
+      "value_yi": 55.054047749999995,
+      "change_vs_base": -0.2043744230603174
+    },
+    {
+      "realization": 1,
+      "discount": 0,
+      "value_yi": 99.27702,
+      "change_vs_base": 0.43472350431040563
+    },
+    {
+      "realization": 1,
+      "discount": 0.1,
+      "value_yi": 89.349318,
+      "change_vs_base": 0.2912511538793652
+    },
+    {
+      "realization": 1,
+      "discount": 0.2,
+      "value_yi": 79.421616,
+      "change_vs_base": 0.14777880344832472
+    },
+    {
+      "realization": 1,
+      "discount": 0.3,
+      "value_yi": 69.49391399999999,
+      "change_vs_base": 0.004306453017283829
+    },
+    {
+      "realization": 1,
+      "discount": 0.4,
+      "value_yi": 59.56621199999999,
+      "change_vs_base": -0.13916589741375662
+    }
+  ],
+  "candidates": [
+    {
+      "model": "吉利星愿",
+      "candidate_sales_wan": 46.6,
+      "year": 2026,
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "8.68标配",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://www.galaxy-geely.com/xingyuan"
+    },
+    {
+      "model": "宏光MINI EV",
+      "candidate_sales_wan": 43.6,
+      "year": 2026,
+      "entry_price_wan": "4.48",
+      "entry_features": "U/U/U/U",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://www.wuling.com/carDetail?id=321"
+    },
+    {
+      "model": "秦PLUS DM",
+      "candidate_sales_wan": 38.7,
+      "year": 2026,
+      "entry_price_wan": "7.98",
+      "entry_features": "U/U/U/U",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://www.byd.com/cn/parameter-comparison?goodsId=152"
+    },
+    {
+      "model": "海鸥",
+      "candidate_sales_wan": 31.1,
+      "year": 2027,
+      "entry_price_wan": "6.59",
+      "entry_features": "N/N/N/U",
+      "heat": "7.29标配",
+      "vent": "7.29标配",
+      "massage": "7.29标配（主驾）",
+      "rear": "待核",
+      "source_urls": "https://chejiahao.autohome.com.cn/info/26691829?reply=reply | https://product.58che.com/293/292726/param.shtml"
+    },
+    {
+      "model": "秦L DM-i",
+      "candidate_sales_wan": 26.4,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "海豹06 DM-i",
+      "candidate_sales_wan": 22,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "元UP",
+      "candidate_sales_wan": 18.9,
+      "year": 2027,
+      "entry_price_wan": "7.48",
+      "entry_features": "N/N/U/U",
+      "heat": "9.48标配",
+      "vent": "9.48标配",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://cheshihao.cheshi.com/news/3550349.html | https://detail.zol.com.cn/2179/2178243/param.shtml"
+    },
+    {
+      "model": "宋Pro DM",
+      "candidate_sales_wan": 18.1,
+      "year": 2026,
+      "entry_price_wan": "10.28",
+      "entry_features": "U/U/U/U",
+      "heat": "11.89标配",
+      "vent": "11.89标配",
+      "massage": "13.29标配",
+      "rear": "待核",
+      "source_urls": "https://price.pcauto.com.cn/m140342/config.html | https://www.yilu.cn/params/118014/ | https://www.autohome.com.cn/x/hq-32789582.html"
+    },
+    {
+      "model": "吉利熊猫",
+      "candidate_sales_wan": 16.2,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "海豚",
+      "candidate_sales_wan": 16.1,
+      "year": 2025,
+      "entry_price_wan": "9.98",
+      "entry_features": "N/N/N/U",
+      "heat": "10.98标配",
+      "vent": "10.98标配",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://detail.zol.com.cn/2082/2081371/param.shtml | https://detail.zol.com.cn/2082/2081373/param.shtml | https://detail.zol.com.cn/2121/2120178/param.shtml"
+    },
+    {
+      "model": "长安Lumin",
+      "candidate_sales_wan": 15.9,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "宋PLUS DM",
+      "candidate_sales_wan": 20,
+      "year": 2025,
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "15.58标配",
+      "vent": "15.58标配",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": "https://www.dongchedi.com/auto/series/4865/model-238667"
+    },
+    {
+      "model": "小鹏MONA M03",
+      "candidate_sales_wan": 17.5,
+      "year": 2026,
+      "entry_price_wan": "11.98",
+      "entry_features": "S/S/O/U",
+      "heat": "11.98标配",
+      "vent": "11.98标配",
+      "massage": "11.98起选装",
+      "rear": "待核",
+      "source_urls": "https://www.xiaopeng.com/m03/configuration.html?forcePlat=h5"
+    },
+    {
+      "model": "Model Y",
+      "candidate_sales_wan": 42.5,
+      "year": 2026,
+      "entry_price_wan": "26.35",
+      "entry_features": "S/S/N/S",
+      "heat": "26.35标配",
+      "vent": "26.35标配",
+      "massage": "待核",
+      "rear": "26.35标配",
+      "source_urls": "https://www.dongchedi.com/auto/params-carIds-255110-255111-255112-244790-252667-249526"
+    },
+    {
+      "model": "小米SU7",
+      "candidate_sales_wan": 25.8,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "Model 3",
+      "candidate_sales_wan": 20,
+      "year": 2023,
+      "entry_price_wan": "25.99",
+      "entry_features": "U/S/U/S",
+      "heat": "待核",
+      "vent": "25.99标配",
+      "massage": "待核",
+      "rear": "25.99标配",
+      "source_urls": "https://www.12365auto.com/xcdg/20231019/514771.shtml"
+    },
+    {
+      "model": "理想L6",
+      "candidate_sales_wan": 16.7,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "小米YU7",
+      "candidate_sales_wan": 15.4,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    },
+    {
+      "model": "问界M8",
+      "candidate_sales_wan": 15,
+      "year": "待核",
+      "entry_price_wan": "待核",
+      "entry_features": "待核",
+      "heat": "待核",
+      "vent": "待核",
+      "massage": "待核",
+      "rear": "待核",
+      "source_urls": ""
+    }
+  ]
+}

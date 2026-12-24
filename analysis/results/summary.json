@@ -1,0 +1,557 @@
+{
+  "n": 390,
+  "n_positive": 387,
+  "champion": "HistGB+peer",
+  "quantiles": [
+    0.5819172339359275,
+    1.5032382780377507
+  ],
+  "metrics": [
+    {
+      "stage": "test",
+      "method": "Blend MA3+GBDT",
+      "n": 90.0,
+      "WAPE": 0.2426597938147938,
+      "bias": -0.11286600769480244,
+      "MAE": 6459.064467363556,
+      "RMSE": 8124.040382478742
+    },
+    {
+      "stage": "test",
+      "method": "GBDT",
+      "n": 90.0,
+      "WAPE": 0.285026802799588,
+      "bias": -0.11105176826988544,
+      "MAE": 7586.780097629921,
+      "RMSE": 9035.652883499388
+    },
+    {
+      "stage": "test",
+      "method": "GBDT+peer",
+      "n": 90.0,
+      "WAPE": 0.2740498523360316,
+      "bias": -0.11776208805381423,
+      "MAE": 7294.598069513302,
+      "RMSE": 8856.112577984813
+    },
+    {
+      "stage": "test",
+      "method": "HistGB+peer",
+      "n": 90.0,
+      "WAPE": 0.25962487650166094,
+      "bias": -0.10386776845630917,
+      "MAE": 6910.63726830421,
+      "RMSE": 8409.866157434175
+    },
+    {
+      "stage": "test",
+      "method": "Last",
+      "n": 90.0,
+      "WAPE": 0.2768538153281015,
+      "bias": -0.1552800968442144,
+      "MAE": 7369.233333333334,
+      "RMSE": 9613.489992366629
+    },
+    {
+      "stage": "test",
+      "method": "MA3",
+      "n": 90.0,
+      "WAPE": 0.22489425057049034,
+      "bias": -0.11468024711971946,
+      "MAE": 5986.185185185184,
+      "RMSE": 7907.59511974265
+    },
+    {
+      "stage": "test",
+      "method": "Ridge",
+      "n": 90.0,
+      "WAPE": 0.29890730150760597,
+      "bias": -0.0707035755800854,
+      "MAE": 7956.248127684677,
+      "RMSE": 9628.338274212863
+    },
+    {
+      "stage": "test",
+      "method": "Seasonal",
+      "n": 90.0,
+      "WAPE": 0.3835861579562531,
+      "bias": 0.06796585406578727,
+      "MAE": 10210.211111111112,
+      "RMSE": 13335.352894968071
+    },
+    {
+      "stage": "test",
+      "method": "Weighted MA3",
+      "n": 90.0,
+      "WAPE": 0.24038825346468526,
+      "bias": -0.13387923693437967,
+      "MAE": 6398.601111111111,
+      "RMSE": 8372.925179921027
+    },
+    {
+      "stage": "validation",
+      "method": "Blend MA3+GBDT",
+      "n": 90.0,
+      "WAPE": 0.3653740338134971,
+      "bias": 0.07761117744333396,
+      "MAE": 9508.806453746934,
+      "RMSE": 13110.66247547851
+    },
+    {
+      "stage": "validation",
+      "method": "GBDT",
+      "n": 90.0,
+      "WAPE": 0.34443149547592034,
+      "bias": 0.06292511938061104,
+      "MAE": 8963.779918544813,
+      "RMSE": 11991.473908622
+    },
+    {
+      "stage": "validation",
+      "method": "GBDT+peer",
+      "n": 90.0,
+      "WAPE": 0.333338634856239,
+      "bias": 0.03235755687124332,
+      "MAE": 8675.089823219696,
+      "RMSE": 12051.018343717215
+    },
+    {
+      "stage": "validation",
+      "method": "HistGB+peer",
+      "n": 90.0,
+      "WAPE": 0.29797510343634326,
+      "bias": 0.017943528373328032,
+      "MAE": 7754.75902608256,
+      "RMSE": 10550.909011882033
+    },
+    {
+      "stage": "validation",
+      "method": "Last",
+      "n": 90.0,
+      "WAPE": 0.39403826342082376,
+      "bias": 0.11534400660565092,
+      "MAE": 10254.788888888888,
+      "RMSE": 14640.1996946763
+    },
+    {
+      "stage": "validation",
+      "method": "MA3",
+      "n": 90.0,
+      "WAPE": 0.3988082048628441,
+      "bias": 0.09229723550605683,
+      "MAE": 10378.925925925925,
+      "RMSE": 14589.867877451168
+    },
+    {
+      "stage": "validation",
+      "method": "Ridge",
+      "n": 90.0,
+      "WAPE": 0.35339649687749214,
+      "bias": 0.10484824476157142,
+      "MAE": 9197.092785076073,
+      "RMSE": 11862.845864537592
+    },
+    {
+      "stage": "validation",
+      "method": "Seasonal",
+      "n": 90.0,
+      "WAPE": 0.43335751249766785,
+      "bias": 0.10758774624429551,
+      "MAE": 11278.066666666668,
+      "RMSE": 14210.029662960673
+    },
+    {
+      "stage": "validation",
+      "method": "Weighted MA3",
+      "n": 90.0,
+      "WAPE": 0.39459307491086515,
+      "bias": 0.09489727128381971,
+      "MAE": 10269.22777777778,
+      "RMSE": 14532.362401929013
+    }
+  ],
+  "policy": [
+    {
+      "stage": "test",
+      "method": "Model-specific",
+      "n": 90.0,
+      "WAPE": 0.28442430139609753,
+      "bias": -0.08840232472777268,
+      "MAE": 7570.742849161014,
+      "RMSE": 10176.563950541256
+    },
+    {
+      "stage": "validation",
+      "method": "Model-specific",
+      "n": 90.0,
+      "WAPE": 0.27648211190399147,
+      "bias": -0.033631575255288836,
+      "MAE": 7195.4070259963255,
+      "RMSE": 10631.048134627665
+    }
+  ],
+  "checks": [
+    {
+      "model": "海鸥",
+      "year": "2024",
+      "sum_monthly": 479294,
+      "reported": 479294,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海鸥",
+      "year": "2025",
+      "sum_monthly": 529537,
+      "reported": 529537,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海鸥",
+      "year": "2026",
+      "sum_monthly": 341173,
+      "reported": 341173,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豚",
+      "year": "2024",
+      "sum_monthly": 198320,
+      "reported": 198320,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豚",
+      "year": "2025",
+      "sum_monthly": 239312,
+      "reported": 239312,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豚",
+      "year": "2026",
+      "sum_monthly": 274289,
+      "reported": 274289,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model Y",
+      "year": "2024",
+      "sum_monthly": 556689,
+      "reported": 556689,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model Y",
+      "year": "2025",
+      "sum_monthly": 538994,
+      "reported": 538994,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model Y",
+      "year": "2026",
+      "sum_monthly": 572175,
+      "reported": 572175,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model 3",
+      "year": "2024",
+      "sum_monthly": 359971,
+      "reported": 359971,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model 3",
+      "year": "2025",
+      "sum_monthly": 312738,
+      "reported": 312738,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "Model 3",
+      "year": "2026",
+      "sum_monthly": 324443,
+      "reported": 324443,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "秦PLUS DM",
+      "year": "2024",
+      "sum_monthly": 300856,
+      "reported": 300856,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "秦PLUS DM",
+      "year": "2025",
+      "sum_monthly": 265822,
+      "reported": 265822,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "秦PLUS DM",
+      "year": "2026",
+      "sum_monthly": 100300,
+      "reported": 100300,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋Pro DM",
+      "year": "2024",
+      "sum_monthly": 280755,
+      "reported": 280755,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋Pro DM",
+      "year": "2025",
+      "sum_monthly": 232548,
+      "reported": 232548,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋Pro DM",
+      "year": "2026",
+      "sum_monthly": 276451,
+      "reported": 276451,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "元UP",
+      "year": "2024",
+      "sum_monthly": 158293,
+      "reported": 158293,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "元UP",
+      "year": "2025",
+      "sum_monthly": 267179,
+      "reported": 267179,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "元UP",
+      "year": "2026",
+      "sum_monthly": 339045,
+      "reported": 339045,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋PLUS DM",
+      "year": "2024",
+      "sum_monthly": 387572,
+      "reported": 387572,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋PLUS DM",
+      "year": "2025",
+      "sum_monthly": 321537,
+      "reported": 321537,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宋PLUS DM",
+      "year": "2026",
+      "sum_monthly": 219734,
+      "reported": 219734,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豹06 DM-i",
+      "year": "2024",
+      "sum_monthly": 236495,
+      "reported": 236495,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豹06 DM-i",
+      "year": "2025",
+      "sum_monthly": 164846,
+      "reported": 164846,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "海豹06 DM-i",
+      "year": "2026",
+      "sum_monthly": 96560,
+      "reported": 96560,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宏光MINI EV",
+      "year": "2024",
+      "sum_monthly": 175146,
+      "reported": 225371,
+      "diff": -50225,
+      "coverage": "partial"
+    },
+    {
+      "model": "宏光MINI EV",
+      "year": "2025",
+      "sum_monthly": 440687,
+      "reported": 440687,
+      "diff": 0,
+      "coverage": "complete"
+    },
+    {
+      "model": "宏光MINI EV",
+      "year": "2026",
+      "sum_monthly": 175174,
+      "reported": 175174,
+      "diff": 0,
+      "coverage": "complete"
+    }
+  ],
+  "opportunity": [
+    {
+      "model": "Model 3",
+      "next3": 75819.0665739117,
+      "ma3_ref": 91820.0,
+      "last3_actual": 91820.0,
+      "ytd_2025": 281756.0,
+      "ytd_2026": 324443.0,
+      "yoy": 0.15150342849841714,
+      "selection": "HistGB+peer",
+      "vol_low": 44120.42150029464,
+      "vol_high": 113974.12307899659
+    },
+    {
+      "model": "Model Y",
+      "next3": 129273.43135189483,
+      "ma3_ref": 157104.0,
+      "last3_actual": 157104.0,
+      "ytd_2025": 472805.0,
+      "ytd_2026": 572175.0,
+      "yoy": 0.2101712122333732,
+      "selection": "Seasonal",
+      "vol_low": 75226.43759370066,
+      "vol_high": 194328.77034145375
+    },
+    {
+      "model": "元UP",
+      "next3": 66090.05384284642,
+      "ma3_ref": 137631.0,
+      "last3_actual": 137631.0,
+      "ytd_2025": 240050.0,
+      "ytd_2026": 339045.0,
+      "yoy": 0.4123932514059572,
+      "selection": "Seasonal",
+      "vol_low": 38458.94132290571,
+      "vol_high": 99349.09873414268
+    },
+    {
+      "model": "宋PLUS DM",
+      "next3": 58560.586529770815,
+      "ma3_ref": 60404.0,
+      "last3_actual": 60404.0,
+      "ytd_2025": 301394.0,
+      "ytd_2026": 219734.0,
+      "yoy": -0.27094102735953607,
+      "selection": "HistGB+peer",
+      "vol_low": 34077.41453106977,
+      "vol_high": 88030.51525589338
+    },
+    {
+      "model": "宋Pro DM",
+      "next3": 62904.07426187422,
+      "ma3_ref": 86998.0,
+      "last3_actual": 86998.0,
+      "ytd_2025": 211611.0,
+      "ytd_2026": 276451.0,
+      "yoy": 0.3064112924186362,
+      "selection": "HistGB+peer",
+      "vol_low": 36604.96489777002,
+      "vol_high": 94559.8122749786
+    },
+    {
+      "model": "宏光MINI EV",
+      "next3": 65547.29137894532,
+      "ma3_ref": 88234.0,
+      "last3_actual": 88234.0,
+      "ytd_2025": 422161.0,
+      "ytd_2026": 175174.0,
+      "yoy": -0.5850540433626034,
+      "selection": "HistGB+peer",
+      "vol_low": 38143.09849122813,
+      "vol_high": 98533.19742252446
+    },
+    {
+      "model": "海豚",
+      "next3": 63589.77338958541,
+      "ma3_ref": 104608.0,
+      "last3_actual": 104608.0,
+      "ytd_2025": 214895.0,
+      "ytd_2026": 274289.0,
+      "yoy": 0.2763861420693827,
+      "selection": "Seasonal",
+      "vol_low": 37003.98503747999,
+      "vol_high": 95590.58145097115
+    },
+    {
+      "model": "海豹06 DM-i",
+      "next3": 22812.29244338118,
+      "ma3_ref": 21992.0,
+      "last3_actual": 21992.0,
+      "ytd_2025": 155294.0,
+      "ytd_2026": 96560.0,
+      "yoy": -0.3782116501603411,
+      "selection": "MA3",
+      "vol_low": 13274.866118389837,
+      "vol_high": 34292.31121068192
+    },
+    {
+      "model": "海鸥",
+      "next3": 82458.2792444178,
+      "ma3_ref": 113922.0,
+      "last3_actual": 113922.0,
+      "ytd_2025": 484910.0,
+      "ytd_2026": 341173.0,
+      "yoy": -0.2964199542183086,
+      "selection": "HistGB+peer",
+      "vol_low": 47983.893773027914,
+      "vol_high": 123954.44170133462
+    },
+    {
+      "model": "秦PLUS DM",
+      "next3": 21278.56008847068,
+      "ma3_ref": 26490.0,
+      "last3_actual": 26490.0,
+      "ytd_2025": 237593.0,
+      "ytd_2026": 100300.0,
+      "yoy": -0.5778495157685621,
+      "selection": "Seasonal",
+      "vol_low": 12382.360828822284,
+      "vol_high": 31986.746026515473
+    }
+  ]
+}

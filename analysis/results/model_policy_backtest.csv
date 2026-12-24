@@ -1,0 +1,181 @@
+stage,origin,month,horizon,model,method,actual,prediction
+validation,2025-05,2025-06,1,Model 3,Model-specific,20346.0,26124.176073908242
+validation,2025-05,2025-06,1,Model Y,Model-specific,51253.0,43951.0
+validation,2025-05,2025-06,1,元UP,Model-specific,10952.0,10105.0
+validation,2025-05,2025-06,1,宋PLUS DM,Model-specific,24586.0,29470.020260621823
+validation,2025-05,2025-06,1,宋Pro DM,Model-specific,15249.0,18384.726843317352
+validation,2025-05,2025-06,1,宏光MINI EV,Model-specific,27735.0,28876.11865809806
+validation,2025-05,2025-06,1,海豚,Model-specific,22924.0,10860.0
+validation,2025-05,2025-06,1,海豹06 DM-i,Model-specific,15881.0,12695.333333333334
+validation,2025-05,2025-06,1,海鸥,Model-specific,51295.0,50361.25474354275
+validation,2025-05,2025-06,1,秦PLUS DM,Model-specific,13956.0,30578.0
+validation,2025-05,2025-07,2,Model 3,Model-specific,22048.0,24993.964046542966
+validation,2025-05,2025-07,2,Model Y,Model-specific,45838.0,41405.0
+validation,2025-05,2025-07,2,元UP,Model-specific,12620.0,10666.0
+validation,2025-05,2025-07,2,宋PLUS DM,Model-specific,21444.0,31833.31713237942
+validation,2025-05,2025-07,2,宋Pro DM,Model-specific,13506.0,18220.759685317134
+validation,2025-05,2025-07,2,宏光MINI EV,Model-specific,26789.0,31191.79024281218
+validation,2025-05,2025-07,2,海豚,Model-specific,19865.0,12399.0
+validation,2025-05,2025-07,2,海豹06 DM-i,Model-specific,13740.0,12695.333333333334
+validation,2025-05,2025-07,2,海鸥,Model-specific,44989.0,53189.251295858216
+validation,2025-05,2025-07,2,秦PLUS DM,Model-specific,21343.0,29074.0
+validation,2025-05,2025-08,3,Model 3,Model-specific,24304.0,24749.412982185655
+validation,2025-05,2025-08,3,Model Y,Model-specific,58888.0,56309.0
+validation,2025-05,2025-08,3,元UP,Model-specific,23520.0,12118.0
+validation,2025-05,2025-08,3,宋PLUS DM,Model-specific,13053.0,31521.8497454564
+validation,2025-05,2025-08,3,宋Pro DM,Model-specific,13555.0,18168.74387534005
+validation,2025-05,2025-08,3,宏光MINI EV,Model-specific,31371.0,31102.747346958793
+validation,2025-05,2025-08,3,海豚,Model-specific,21708.0,15164.0
+validation,2025-05,2025-08,3,海豹06 DM-i,Model-specific,13980.0,12695.333333333334
+validation,2025-05,2025-08,3,海鸥,Model-specific,34204.0,52668.83716189054
+validation,2025-05,2025-08,3,秦PLUS DM,Model-specific,25849.0,16672.0
+validation,2025-08,2025-09,1,Model 3,Model-specific,30905.0,25231.842818663998
+validation,2025-08,2025-09,1,Model Y,Model-specific,59907.0,51152.0
+validation,2025-08,2025-09,1,元UP,Model-specific,31775.0,14103.0
+validation,2025-08,2025-09,1,宋PLUS DM,Model-specific,14935.0,14655.814683537767
+validation,2025-08,2025-09,1,宋Pro DM,Model-specific,13511.0,15247.605014091283
+validation,2025-08,2025-09,1,宏光MINI EV,Model-specific,54498.0,21830.56987472152
+validation,2025-08,2025-09,1,海豚,Model-specific,21888.0,20346.0
+validation,2025-08,2025-09,1,海豹06 DM-i,Model-specific,14643.0,14533.666666666666
+validation,2025-08,2025-09,1,海鸥,Model-specific,34586.0,47678.64175478086
+validation,2025-08,2025-09,1,秦PLUS DM,Model-specific,31775.0,20005.0
+validation,2025-08,2025-10,2,Model 3,Model-specific,22935.0,26193.14470821059
+validation,2025-08,2025-10,2,Model Y,Model-specific,38562.0,42265.0
+validation,2025-08,2025-10,2,元UP,Model-specific,37685.0,23591.0
+validation,2025-08,2025-10,2,宋PLUS DM,Model-specific,20613.0,17967.58244303721
+validation,2025-08,2025-10,2,宋Pro DM,Model-specific,15758.0,20329.81034309755
+validation,2025-08,2025-10,2,宏光MINI EV,Model-specific,61119.0,25162.976390248325
+validation,2025-08,2025-10,2,海豚,Model-specific,26766.0,21710.0
+validation,2025-08,2025-10,2,海豹06 DM-i,Model-specific,14721.0,14533.666666666666
+validation,2025-08,2025-10,2,海鸥,Model-specific,36604.0,46948.21657265671
+validation,2025-08,2025-10,2,秦PLUS DM,Model-specific,35096.0,27097.0
+validation,2025-08,2025-11,3,Model 3,Model-specific,31124.0,26798.836181554827
+validation,2025-08,2025-11,3,Model Y,Model-specific,55576.0,46595.0
+validation,2025-08,2025-11,3,元UP,Model-specific,37757.0,24070.0
+validation,2025-08,2025-11,3,宋PLUS DM,Model-specific,19952.0,18420.37827337062
+validation,2025-08,2025-11,3,宋Pro DM,Model-specific,21362.0,20656.529390599273
+validation,2025-08,2025-11,3,宏光MINI EV,Model-specific,53581.0,25178.574871653505
+validation,2025-08,2025-11,3,海豚,Model-specific,30971.0,21712.0
+validation,2025-08,2025-11,3,海豹06 DM-i,Model-specific,14200.0,14533.666666666666
+validation,2025-08,2025-11,3,海鸥,Model-specific,50106.0,47940.62394244839
+validation,2025-08,2025-11,3,秦PLUS DM,Model-specific,38060.0,27121.0
+validation,2025-11,2025-12,1,Model 3,Model-specific,30982.0,29856.64694676616
+validation,2025-11,2025-12,1,Model Y,Model-specific,66189.0,61984.0
+validation,2025-11,2025-12,1,元UP,Model-specific,27129.0,24660.0
+validation,2025-11,2025-12,1,宋PLUS DM,Model-specific,20143.0,21676.402299771784
+validation,2025-11,2025-12,1,宋Pro DM,Model-specific,20937.0,21225.495499601144
+validation,2025-11,2025-12,1,宏光MINI EV,Model-specific,18526.0,41297.022769018746
+validation,2025-11,2025-12,1,海豚,Model-specific,24417.0,21760.0
+validation,2025-11,2025-12,1,海豹06 DM-i,Model-specific,9552.0,14521.333333333334
+validation,2025-11,2025-12,1,海鸥,Model-specific,44627.0,44654.592277133226
+validation,2025-11,2025-12,1,秦PLUS DM,Model-specific,28229.0,30522.0
+validation,2025-11,2026-01,2,Model 3,Model-specific,30213.0,22912.50318414467
+validation,2025-11,2026-01,2,Model Y,Model-specific,38916.0,32233.0
+validation,2025-11,2026-01,2,元UP,Model-specific,10886.0,15511.0
+validation,2025-11,2026-01,2,宋PLUS DM,Model-specific,14017.0,16585.7966639553
+validation,2025-11,2026-01,2,宋Pro DM,Model-specific,21037.0,16288.356234785284
+validation,2025-11,2026-01,2,宏光MINI EV,Model-specific,1572.0,31032.137623332444
+validation,2025-11,2026-01,2,海豚,Model-specific,12036.0,10157.0
+validation,2025-11,2026-01,2,海豹06 DM-i,Model-specific,9001.0,14521.333333333334
+validation,2025-11,2026-01,2,海鸥,Model-specific,20145.0,34599.95263447926
+validation,2025-11,2026-01,2,秦PLUS DM,Model-specific,11681.0,13153.0
+validation,2025-11,2026-02,3,Model 3,Model-specific,17195.0,19977.31341858739
+validation,2025-11,2026-02,3,Model Y,Model-specific,41404.0,8032.0
+validation,2025-11,2026-02,3,元UP,Model-specific,11063.0,15605.0
+validation,2025-11,2026-02,3,宋PLUS DM,Model-specific,10308.0,14293.582329732077
+validation,2025-11,2026-02,3,宋Pro DM,Model-specific,16456.0,14398.553205187947
+validation,2025-11,2026-02,3,宏光MINI EV,Model-specific,6341.0,24595.437440363738
+validation,2025-11,2026-02,3,海豚,Model-specific,10100.0,8304.0
+validation,2025-11,2026-02,3,海豹06 DM-i,Model-specific,9048.0,14521.333333333334
+validation,2025-11,2026-02,3,海鸥,Model-specific,20190.0,26850.970185016868
+validation,2025-11,2026-02,3,秦PLUS DM,Model-specific,12135.0,15881.0
+test,2026-02,2026-03,1,Model 3,Model-specific,29814.0,25509.148368769012
+test,2026-02,2026-03,1,Model Y,Model-specific,55856.0,49029.0
+test,2026-02,2026-03,1,元UP,Model-specific,20899.0,25036.0
+test,2026-02,2026-03,1,宋PLUS DM,Model-specific,22531.0,23911.56003097663
+test,2026-02,2026-03,1,宋Pro DM,Model-specific,24497.0,23948.128274285278
+test,2026-02,2026-03,1,宏光MINI EV,Model-specific,13549.0,20794.121656664847
+test,2026-02,2026-03,1,海豚,Model-specific,25770.0,15814.0
+test,2026-02,2026-03,1,海豹06 DM-i,Model-specific,11916.0,9200.333333333334
+test,2026-02,2026-03,1,海鸥,Model-specific,30636.0,21833.884086366117
+test,2026-02,2026-03,1,秦PLUS DM,Model-specific,11425.0,19317.0
+test,2026-02,2026-04,2,Model 3,Model-specific,27335.0,22133.914316556886
+test,2026-02,2026-04,2,Model Y,Model-specific,52143.0,33960.0
+test,2026-02,2026-04,2,元UP,Model-specific,24602.0,16044.0
+test,2026-02,2026-04,2,宋PLUS DM,Model-specific,24563.0,19009.21350011862
+test,2026-02,2026-04,2,宋Pro DM,Model-specific,27107.0,18929.13042277405
+test,2026-02,2026-04,2,宏光MINI EV,Model-specific,14358.0,16564.202991856837
+test,2026-02,2026-04,2,海豚,Model-specific,21930.0,18218.0
+test,2026-02,2026-04,2,海豹06 DM-i,Model-specific,10200.0,9200.333333333334
+test,2026-02,2026-04,2,海鸥,Model-specific,27204.0,18571.61921217483
+test,2026-02,2026-04,2,秦PLUS DM,Model-specific,10700.0,11350.0
+test,2026-02,2026-05,3,Model 3,Model-specific,31217.0,20474.002470153504
+test,2026-02,2026-05,3,Model Y,Model-specific,54765.0,39527.0
+test,2026-02,2026-05,3,元UP,Model-specific,28114.0,13545.0
+test,2026-02,2026-05,3,宋PLUS DM,Model-specific,27155.0,17521.209432267937
+test,2026-02,2026-05,3,宋Pro DM,Model-specific,28177.0,17509.54743757045
+test,2026-02,2026-05,3,宏光MINI EV,Model-specific,17857.0,14944.199950849064
+test,2026-02,2026-05,3,海豚,Model-specific,22260.0,18280.0
+test,2026-02,2026-05,3,海豹06 DM-i,Model-specific,8621.0,9200.333333333334
+test,2026-02,2026-05,3,海鸥,Model-specific,39919.0,17482.04536854257
+test,2026-02,2026-05,3,秦PLUS DM,Model-specific,10401.0,11813.0
+test,2026-05,2026-06,1,Model 3,Model-specific,32637.0,24941.82737456438
+test,2026-05,2026-06,1,Model Y,Model-specific,56454.0,51253.0
+test,2026-05,2026-06,1,元UP,Model-specific,32523.0,10952.0
+test,2026-05,2026-06,1,宋PLUS DM,Model-specific,27927.0,20715.594607193238
+test,2026-05,2026-06,1,宋Pro DM,Model-specific,29867.0,23388.79082054373
+test,2026-05,2026-06,1,宏光MINI EV,Model-specific,16263.0,13761.172477507702
+test,2026-05,2026-06,1,海豚,Model-specific,25528.0,22924.0
+test,2026-05,2026-06,1,海豹06 DM-i,Model-specific,5154.0,10245.666666666666
+test,2026-05,2026-06,1,海鸥,Model-specific,25080.0,39184.36869057896
+test,2026-05,2026-06,1,秦PLUS DM,Model-specific,6370.0,13956.0
+test,2026-05,2026-07,2,Model 3,Model-specific,33743.0,24817.307070846316
+test,2026-05,2026-07,2,Model Y,Model-specific,59836.0,45838.0
+test,2026-05,2026-07,2,元UP,Model-specific,37658.0,12620.0
+test,2026-05,2026-07,2,宋PLUS DM,Model-specific,16242.0,21305.737136380856
+test,2026-05,2026-07,2,宋Pro DM,Model-specific,20888.0,19824.80770799516
+test,2026-05,2026-07,2,宏光MINI EV,Model-specific,7958.0,14879.084537495795
+test,2026-05,2026-07,2,海豚,Model-specific,22910.0,19865.0
+test,2026-05,2026-07,2,海豹06 DM-i,Model-specific,8543.0,10245.666666666666
+test,2026-05,2026-07,2,海鸥,Model-specific,27971.0,37683.73065417338
+test,2026-05,2026-07,2,秦PLUS DM,Model-specific,5513.0,21343.0
+test,2026-05,2026-08,3,Model 3,Model-specific,30469.0,25963.132799385305
+test,2026-05,2026-08,3,Model Y,Model-specific,55697.0,58888.0
+test,2026-05,2026-08,3,元UP,Model-specific,35669.0,23520.0
+test,2026-05,2026-08,3,宋PLUS DM,Model-specific,16587.0,22483.633402372205
+test,2026-05,2026-08,3,宋Pro DM,Model-specific,21424.0,21330.116984798948
+test,2026-05,2026-08,3,宏光MINI EV,Model-specific,9042.0,15968.346547099287
+test,2026-05,2026-08,3,海豚,Model-specific,29147.0,21708.0
+test,2026-05,2026-08,3,海豹06 DM-i,Model-specific,12085.0,10245.666666666666
+test,2026-05,2026-08,3,海鸥,Model-specific,36106.0,38507.843285665855
+test,2026-05,2026-08,3,秦PLUS DM,Model-specific,5585.0,25849.0
+test,2026-08,2026-09,1,Model 3,Model-specific,32418.0,30121.246702217948
+test,2026-08,2026-09,1,Model Y,Model-specific,62948.0,59907.0
+test,2026-08,2026-09,1,元UP,Model-specific,37579.0,31775.0
+test,2026-08,2026-09,1,宋PLUS DM,Model-specific,18116.0,20103.396213100496
+test,2026-08,2026-09,1,宋Pro DM,Model-specific,25272.0,21604.20605805346
+test,2026-08,2026-09,1,宏光MINI EV,Model-specific,10695.0,17849.38087561186
+test,2026-08,2026-09,1,海豚,Model-specific,35141.0,21888.0
+test,2026-08,2026-09,1,海豹06 DM-i,Model-specific,10859.0,8594.0
+test,2026-08,2026-09,1,海鸥,Model-specific,38650.0,36434.49356289368
+test,2026-08,2026-09,1,秦PLUS DM,Model-specific,5789.0,31775.0
+test,2026-08,2026-10,2,Model 3,Model-specific,29262.0,30812.201237503643
+test,2026-08,2026-10,2,Model Y,Model-specific,38567.0,38562.0
+test,2026-08,2026-10,2,元UP,Model-specific,48916.0,37685.0
+test,2026-08,2026-10,2,宋PLUS DM,Model-specific,19175.0,20817.70836403258
+test,2026-08,2026-10,2,宋Pro DM,Model-specific,31259.0,23282.372448645285
+test,2026-08,2026-10,2,宏光MINI EV,Model-specific,31402.0,18375.68328254111
+test,2026-08,2026-10,2,海豚,Model-specific,39096.0,26766.0
+test,2026-08,2026-10,2,海豹06 DM-i,Model-specific,7311.0,8594.0
+test,2026-08,2026-10,2,海鸥,Model-specific,32287.0,37729.05200181976
+test,2026-08,2026-10,2,秦PLUS DM,Model-specific,12776.0,35096.0
+test,2026-08,2026-11,3,Model 3,Model-specific,30140.0,31868.0893613199
+test,2026-08,2026-11,3,Model Y,Model-specific,55589.0,55576.0
+test,2026-08,2026-11,3,元UP,Model-specific,51136.0,37757.0
+test,2026-08,2026-11,3,宋PLUS DM,Model-specific,23113.0,20812.177082286402
+test,2026-08,2026-11,3,宋Pro DM,Model-specific,30467.0,23364.01309475884
+test,2026-08,2026-11,3,宏光MINI EV,Model-specific,46137.0,18025.774534167907
+test,2026-08,2026-11,3,海豚,Model-specific,30371.0,30971.0
+test,2026-08,2026-11,3,海豹06 DM-i,Model-specific,3822.0,8594.0
+test,2026-08,2026-11,3,海鸥,Model-specific,42985.0,38145.17444666716
+test,2026-08,2026-11,3,秦PLUS DM,Model-specific,7925.0,38060.0

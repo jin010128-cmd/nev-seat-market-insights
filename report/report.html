@@ -233,7 +233,7 @@ li { margin-bottom: 1.2mm; }
 <p style="font-size:8.4pt;color:#5A6878">锚点：盖世汽车研究院，带通风、按摩的单个座椅约1,750元，普通座椅约1,130元[S1]，即两前座差约1,240元，与通风+按摩500+700元一致；加热与后排加热单价为假设。</p>
 </div>
 </div>
-<div class="note"><b>结论与敏感性：</b>增量约30亿元（+43%），其中10–15万元贡献9.5亿、15–20万元9.9亿、10万元以下5.8亿，15万元以下合计约51%。单车价值整体±25%时，当前与下沉情景分别为52–87亿元和75–124亿元，“增量主要来自15万元以下、通风和按摩贡献最大”的结论不变。数值为情景测算，不是订单或营收预测。</div>
+<div class="note"><b>结论与敏感性：</b>增量约30亿元（+43%），其中10–15万元贡献9.5亿、15–20万元9.9亿、10万元以下5.8亿，15万元以下合计约51%。单车价值整体±25%时，当前与下沉情景分别为52–87亿元和75–124亿元，“增量主要来自15万元以下、通风和按摩贡献最大”的结论不变。量价压力测试：若供应商单车价值下降约30.3%，即可抵消全部配置升级带来的增量。数值为情景测算，不是订单或营收预测。</div>
 <div class="foot"><span>金婷 · 个人研究作品 · 2026-12-24</span><span>07 / 12</span></div>
 </section>
 
@@ -292,32 +292,34 @@ li { margin-bottom: 1.2mm; }
 <section class="page">
 <p class="eyebrow">中国新能源车座椅产业机会研究 / 需求预警</p>
 <h1>销量预测的用途：找出需要人工复核的车型</h1>
-<p class="sub">10款车型、2024.07–2026.11共同窗口（29个月×10款）月度批发数据；直接预测未来1–3个月；验证集选模，测试集只评估；每个起点只用起点前数据。</p>
+<p class="sub">10款车型、390条月度批发记录（29组年度对账差为0）；直接预测未来1–3个月；按时间滚动切分，验证集选模，测试集只评估。</p>
 <div class="kpis">
-<div class="kpi"><b>26.2%</b><span>验证集最优模型（HistGB+同行特征）测试WAPE</span></div>
+<div class="kpi"><b>26.0%</b><span>验证集最优模型（HistGB+同行特征）测试WAPE</span></div>
 <div class="kpi o"><b>22.5%</b><span>简单基线MA3（近三月均值）测试WAPE</span></div>
-<div class="kpi"><b>70.2 / 88.9万</b><span>2026.12–2027.02合计：模型 / MA3</span></div>
+<div class="kpi"><b>64.8 / 88.9万</b><span>2026.12–2027.02合计：模型 / MA3</span></div>
 </div>
 <table>
 <tr><th>方法</th><th class="n">验证WAPE</th><th class="n">测试WAPE</th><th class="n">测试Bias</th></tr>
 <tr><td>上月销量</td><td class="n">39.4%</td><td class="n">27.7%</td><td class="n">−15.5%</td></tr>
 <tr><td>MA3</td><td class="n">39.9%</td><td class="n">22.5%</td><td class="n">−11.5%</td></tr>
 <tr><td>加权MA3</td><td class="n">39.5%</td><td class="n">24.0%</td><td class="n">−13.4%</td></tr>
-<tr><td>GBDT</td><td class="n">38.5%</td><td class="n">30.0%</td><td class="n">−15.6%</td></tr>
-<tr><td>GBDT+同行</td><td class="n">38.2%</td><td class="n">27.7%</td><td class="n">−14.1%</td></tr>
-<tr><td>HistGB+同行</td><td class="n">38.0%</td><td class="n">26.2%</td><td class="n">−9.9%</td></tr>
+<tr><td>GBDT</td><td class="n">34.4%</td><td class="n">28.5%</td><td class="n">−11.1%</td></tr>
+<tr><td>GBDT+同行</td><td class="n">33.3%</td><td class="n">27.4%</td><td class="n">−11.8%</td></tr>
+<tr><td>HistGB+同行</td><td class="n">29.8%</td><td class="n">26.0%</td><td class="n">−10.4%</td></tr>
 </table>
 <h2>结论：不替代基线，而是作为预警</h2>
-<p>复杂模型在验证期略优，但测试期没有超过MA3（1个月步长：20.4% vs 16.1%），因此不把它作为单一预测值，而是把“两种方法差异大”或“历史误差高”的车型列入复核清单。规则：模型与MA3差异绝对值&gt;20%，或该车型测试WAPE&gt;30%。</p>
+<p>复杂模型在验证期最优，但测试期没有超过MA3，因此不把它作为单一预测值，而是把“两种方法差异大”或“历史误差高”的车型列入复核清单。规则：模型与MA3差异绝对值&gt;20%，或该车型测试WAPE&gt;30%，共7款。</p>
 <table>
 <tr><th>需复核车型</th><th class="n">模型 vs MA3</th><th class="n">测试WAPE</th><th>优先排查</th></tr>
-<tr><td>元UP</td><td class="n">−42.6%</td><td class="n">30.7%</td><td>版本更新、出口拆分</td></tr>
-<tr><td>秦PLUS DM</td><td class="n">−30.4%</td><td class="n">69.8%</td><td>换代与动力版本拆分</td></tr>
-<tr><td>海豚</td><td class="n">−29.1%</td><td class="n">19.0%</td><td>出口、渠道库存</td></tr>
-<tr><td>宏光MINI EV</td><td class="n">−22.2%</td><td class="n">55.0%</td><td>促销与排产</td></tr>
-<tr><td>海豹06 DM-i</td><td class="n">−8.3%</td><td class="n">49.4%</td><td>历史误差高</td></tr>
+<tr><td>元UP</td><td class="n">−52.0%</td><td class="n">29.5%</td><td>版本更新、出口拆分</td></tr>
+<tr><td>海豚</td><td class="n">−39.2%</td><td class="n">22.5%</td><td>出口、渠道库存</td></tr>
+<tr><td>宋Pro DM</td><td class="n">−27.7%</td><td class="n">19.2%</td><td>年款切换</td></tr>
+<tr><td>海鸥</td><td class="n">−27.6%</td><td class="n">26.1%</td><td>2027款上市</td></tr>
+<tr><td>宏光MINI EV</td><td class="n">−25.7%</td><td class="n">46.0%</td><td>促销与排产</td></tr>
+<tr><td>秦PLUS DM</td><td class="n">−19.7%</td><td class="n">79.2%</td><td>换代与动力版本拆分</td></tr>
+<tr><td>海豹06 DM-i</td><td class="n">+3.7%</td><td class="n">41.5%</td><td>历史误差高</td></tr>
 </table>
-<p style="font-size:8.8pt;color:#5A6878">另有海鸥（−23.1%）、宋Pro DM（−22.4%）超过分歧阈值。代码与逐车型结果见 GitHub：jin010128-cmd/nev-seat-market-insights。</p>
+<p style="font-size:8.8pt;color:#5A6878">代码、逐车型结果与交互看板：github.com/jin010128-cmd/nev-seat-market-insights。HistGB测试WAPE随scikit-learn版本可能有±0.7个百分点差异，结论不变。</p>
 <div class="note">与座椅需求的关系：座椅供应商按定点项目生命周期规划产能，月度批发预测的作用是提前发现排产异常；批发含出口（第2页），解读时需拆分国内与海外。</div>
 <div class="foot"><span>金婷 · 个人研究作品 · 2026-12-24</span><span>10 / 12</span></div>
 </section>

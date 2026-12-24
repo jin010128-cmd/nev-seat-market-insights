@@ -1,72 +1,65 @@
-# 中国新能源汽车座椅配置升级与供应商机会研究
+# China NEV Seating Features & Supplier Opportunities
 
-作者：金婷 ｜ 数据截至 2026-12-24 ｜ 个人研究作品，基于公开数据，非企业官方研究
+**Jin Ting** · independent research · data as of 24 Dec 2026 · public sources only, not an official company forecast
 
-- 📄 研究报告（12页）：[`report/中国新能源汽车座椅配置升级与供应商机会研究_V3.0.pdf`](report/)
-- 📊 在线交互看板：<https://jin010128-cmd.github.io/nev-seat-market-insights/>
+- **Interactive dashboard (English / 中文):** <https://jin010128-cmd.github.io/nev-seat-market-insights/>
+- **Research report (12 pages, Chinese):** [`report/`](report/) · **Presentation:** [`report/`](report/)
+- **Data and reproducible code:** [`analysis/`](analysis/)
 
-## 研究问题
+## Research questions
 
-座椅舒适功能（前排加热、通风、按摩，后排加热）正在从高价车向低价车扩散。本研究回答四个问题：
+1. Where is demand: domestic or export, and in which price bands?
+2. How far have seat comfort features (front heating, ventilation, massage, rear heating) moved down the price ladder?
+3. How large is the supplier-side market for these features, and how sensitive is it to price pressure?
+4. Can monthly sales forecasts support planning, and which models need manual review?
 
-1. **需求在哪里？** 新能源批发增长来自国内还是出口？销量集中在哪些价格段？
-2. **下沉到了什么程度？** 同一车型上，带功能的版本价格是否在下降？热销车里哪些价位已经可选这些功能？
-3. **市场有多大？** 配置继续下沉时，座椅舒适功能的供应商侧市场会增加多少，增量来自哪里？
-4. **怎么监控？** 月度销量预测能否支撑需求规划，误差大的车型如何处理？
+## Key findings
 
-## 主要结论
-
-| 问题 | 结论 |
+| Question | Finding |
 |---|---|
-| 需求在哪里 | 2026年1–11月新能源批发增加约134万辆，出口增加约287万辆，扣除出口后的国内批发同比约 −13%；15万元以下占2025年国内新能源销量的50.6% |
-| 下沉程度 | 元UP加热+通风版本从11.98万元降至9.48万元；海鸥2027款自由版（7.29万元）同时提供加热、通风和主驾按摩；19款热销车中，10万元以下11款有8款可选加热和通风 |
-| 市场空间 | 四项功能的供应商侧市场约69亿元；销量不变、仅配置下沉可达约99亿元（+43%），约51%的增量来自15万元以下 |
-| 销量预警 | HistGB+同行特征在验证集最优，但测试集WAPE 26.2%，未超过MA3的22.5%；因此用作预警，对模型与MA3分歧>20%或测试误差>30%的车型设复核规则 |
+| Demand | Jan–Nov 2026 NEV wholesale grew by ~1.34m units while exports grew by ~2.87m; wholesale net of exports fell ~13% YoY. Cars below RMB 150k were 50.6% of 2025 domestic NEV sales. |
+| Feature move-down | Same-model evidence: the cheapest BYD Yuan UP trim with heating + ventilation fell from RMB 119.8k to 94.8k; the 2027 BYD Seagull at RMB 72.9k offers ventilation and driver massage. Evidence covers a 19-model screening list (39 trim-level records; 11 models partially covered). |
+| Market size | Holding 2025 volume fixed, the four features' supplier-side market moves from ~RMB 6.9bn to ~9.9bn (+43%) under an upgrade scenario; about half the uplift comes from cars below RMB 150k. |
+| Price pressure | A 30.3% fall in supplier value per vehicle would offset the full upgrade uplift. |
+| Forecasting | 10 models, 390 monthly observations, nine methods, time-based validation. HistGB with peer features won on validation (WAPE 29.8% vs 39.9%) but lagged the 3-month moving average on test (26.0% vs 22.5%), so it is used to flag seven models for review rather than as a point forecast. |
 
-## 仓库结构
+## Repository layout
 
 ```
-├── data/
-│   ├── monthly_sales.csv            10款车型月度批发销量（390条，逐行附来源URL）
-│   ├── configuration_evidence.csv   38条车型版本配置证据（S标配/O选装/N无/E仅确认存在/U未知）
-│   └── market_inputs.csv            乘联分会、中汽协的市场总量与价格段数据
-├── model.py                         滚动回测9种预测方法，输出误差与未来三个月预测
-├── market_sizing.py                 出口拆分、价格段结构、市场空间情景测算与敏感性
-├── results/                         以上两个脚本的全部输出
-├── report/                          报告PDF、HTML源文件与作图脚本
-└── docs/index.html                  交互看板（GitHub Pages）
+├── docs/index.html          interactive dashboard (GitHub Pages)
+├── report/                  research report (PDF + HTML source), presentation (PPTX), chart script
+└── analysis/
+    ├── monthly_sales.csv            390 monthly wholesale records, source URL on every row
+    ├── config_evidence.csv          trim-level configuration evidence (S standard / O optional / N none / U unknown)
+    ├── candidate_evidence_v31.csv   19-model screening list with lowest verified price per feature
+    ├── scenario_inputs_v31.csv      price-band volume, adoption and component-value assumptions
+    ├── source_register*.csv         source register
+    ├── model_v2.py                  forecasting backtest (9 methods)
+    ├── scenario.py, data_v31.py     sizing, stress test and evidence tables
+    ├── build_dashboard.py           builds docs/index.html from the CSV/JSON outputs
+    └── results/                     all model and scenario outputs
 ```
 
-## 方法要点
-
-**销量预测（`model.py`）**
-- 样本：10款车型，2024.07–2026.11共同完整窗口（29个月 × 10款），批发口径，缺失月份不补零。
-- 时间切分：验证起点 2025-05/08/11，测试起点 2026-02/05/08，每个起点预测未来1–3个月，各90个预测点；每个起点只使用起点及之前的数据。
-- 方法：上月值、MA3、加权MA3、季节性朴素（缺失则MA3）、Ridge、GBDT、GBDT+同行、HistGB+同行、MA3与GBDT融合。
-- 特征：自身销量滞后与均值（对数）、波动、动量、目标月份周期编码、预测步长、车型标识；同行特征为固定六款同行车型（排除自身）的平均动量与平均水平。
-- 选模只看验证集，测试集只用于评估。
-
-**市场空间（`market_sizing.py`）**
-- 市场空间 = Σ 价格段销量 × 功能装配率 × 供应商侧单车价值；销量固定为2025年国内新能源销量，只改变装配率，以隔离“配置效应”。
-- 单车价值锚点：盖世汽车研究院，带通风、按摩的单个座椅约1,750元，普通座椅约1,130元；加热与后排加热单价为假设，并做 ±25% 敏感性。
-- 装配率为基于热销车“可选”比例与中配销售占比的研究假设，不是实测装配率。
-
-## 运行
+## How to run
 
 ```bash
 pip install -r requirements.txt
-python model.py          # 约10秒
-python market_sizing.py
-python report/charts.py  # 重新生成报告图表（需中文字体，路径见脚本）
+cd analysis
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python model_v2.py   # ~30 s
+python scenario.py
+python data_v31.py
+python build_dashboard.py
 ```
 
-## 局限
+`results/` holds the original run. Across scikit-learn versions the HistGB test WAPE can differ by about 0.7 pp (25.2% on 1.9); all other methods reproduce exactly and the conclusions do not change.
 
-- “任一版本可选”不等于装配率；版本销量结构是市场空间最大的不确定性来源。
-- 单车价值部分为假设；10–20万元价格段热销样本仅2款，装配率靠插值。
-- 销量数据为批发口径，含出口；10款车型不代表全市场。
-- 配置年份（2026年12月在售款）与销量年份（2025年）不完全对应。
+## Limitations
 
-## 数据来源
+- "Available on some trim" is not an adoption rate; trim-level sales mix is the largest uncertainty in the sizing.
+- Adoption rates and component values are stated assumptions, anchored to public industry estimates.
+- Wholesale data (Gasgoo, CPCA basis) include exports; ten models are not the whole market.
+- Trim prices are MSRPs, not transaction prices; model years are not launch years.
 
-销量来自盖世汽车车型销量页（乘联会批发口径）；市场总量来自乘联分会与中汽协公开数据；配置来自懂车帝、ZOL、汽车之家、品牌官网等逐版本参数页。每条记录的来源URL保存在 `data/` 中，报告最后一页列出主要来源。
+## 中文摘要
+
+基于公开数据研究中国新能源汽车座椅舒适功能（前排加热、通风、按摩，后排加热）的配置下沉与供应商机会：拆分批发、零售与出口口径；按价格段测算 15 万元以下占 2025 年国内新能源销量 50.6%；整理 19 款筛选车型、39 条版本配置证据，跨年款显示功能门槛下探；按价格段 × 装配率 × 单车价值测算，四项功能供应商侧市场约 69 亿元，配置下沉情景约 99 亿元，单车价值下降约 30.3% 即可抵消全部增量；10 款车型 390 条月度销量回测 9 种方法，测试期 MA3 优于 HistGB，因此模型用于标记 7 款需复核车型。完整报告见 `report/`，交互看板支持中英文切换。
